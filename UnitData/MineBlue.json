@@ -26,6 +26,7 @@
     "IsObjectiveForSpectres": false,
     "IsObjectiveForPilots": false,
     "IsObjectiveForTitans": false,
+    "ForceCombatUnitLayer": true,
     "BehaviorTree": {
         "Name": "Behavior",
         "EntryTask": {

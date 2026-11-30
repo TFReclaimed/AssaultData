@@ -27,6 +27,7 @@
         "IsObjectiveForSpectres": true,
         "IsObjectiveForPilots": true,
         "IsObjectiveForTitans": true,
+        "ForceCombatUnitLayer": true,
         "BehaviorTree": {
             "Name": "Behavior",
             "EntryTask": {
@@ -140,6 +141,7 @@
         "IsObjectiveForSpectres": true,
         "IsObjectiveForPilots": true,
         "IsObjectiveForTitans": true,
+        "ForceCombatUnitLayer": true,
         "BehaviorTree": null,
         "Collider": {
             "Layer": 12,
@@ -190,6 +192,7 @@
         "IsObjectiveForSpectres": true,
         "IsObjectiveForPilots": true,
         "IsObjectiveForTitans": true,
+        "ForceCombatUnitLayer": true,
         "BehaviorTree": {
             "Name": "Behavior",
             "EntryTask": {
@@ -306,6 +309,7 @@
         "IsObjectiveForSpectres": true,
         "IsObjectiveForPilots": true,
         "IsObjectiveForTitans": true,
+        "ForceCombatUnitLayer": true,
         "BehaviorTree": {
             "Name": "Behavior",
             "EntryTask": {
@@ -419,6 +423,7 @@
         "IsObjectiveForSpectres": true,
         "IsObjectiveForPilots": true,
         "IsObjectiveForTitans": true,
+        "ForceCombatUnitLayer": true,
         "BehaviorTree": null,
         "Collider": {
             "Layer": 12,
@@ -469,6 +474,7 @@
         "IsObjectiveForSpectres": true,
         "IsObjectiveForPilots": true,
         "IsObjectiveForTitans": true,
+        "ForceCombatUnitLayer": true,
         "BehaviorTree": {
             "Name": "Behavior",
             "EntryTask": {
@@ -585,6 +591,7 @@
         "IsObjectiveForSpectres": true,
         "IsObjectiveForPilots": true,
         "IsObjectiveForTitans": true,
+        "ForceCombatUnitLayer": true,
         "BehaviorTree": {
             "Name": "Behavior",
             "EntryTask": {
@@ -701,6 +708,7 @@
         "IsObjectiveForSpectres": true,
         "IsObjectiveForPilots": true,
         "IsObjectiveForTitans": true,
+        "ForceCombatUnitLayer": true,
         "BehaviorTree": {
             "Name": "Behavior",
             "EntryTask": {
@@ -814,6 +822,7 @@
         "IsObjectiveForSpectres": true,
         "IsObjectiveForPilots": true,
         "IsObjectiveForTitans": true,
+        "ForceCombatUnitLayer": true,
         "BehaviorTree": null,
         "Collider": {
             "Layer": 12,

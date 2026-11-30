@@ -23,6 +23,7 @@
     "IsObjectiveForSpectres": false,
     "IsObjectiveForPilots": false,
     "IsObjectiveForTitans": false,
+    "ForceCombatUnitLayer": false,
     "BehaviorTree": null,
     "Collider": {
         "Layer": 15,
