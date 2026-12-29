@@ -778,8 +778,8 @@
     "Collider": {
         "Layer": 0,
         "Collider": {
-            "Type": "Box",
-            "Offset": {
+            "$type": "BoxColliderData",
+            "Center": {
                 "X": 0.0,
                 "Y": 0.0,
                 "Z": 0.0
@@ -789,8 +789,11 @@
                 "Y": 1.0,
                 "Z": 1.0
             },
-            "Vertices": [],
-            "Triangles": []
+            "Scale": {
+                "X": 2.0,
+                "Y": 2.0,
+                "Z": 2.0
+            }
         }
     },
     "Obstacle": null,

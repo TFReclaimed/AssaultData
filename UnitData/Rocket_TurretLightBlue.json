@@ -97,10 +97,10 @@
     "Collider": {
         "Layer": 9,
         "Collider": {
-            "Type": "Box",
-            "Offset": {
+            "$type": "BoxColliderData",
+            "Center": {
                 "X": 0.0,
-                "Y": 1.5,
+                "Y": 0.75,
                 "Z": 0.0
             },
             "Size": {
@@ -108,8 +108,11 @@
                 "Y": 1.5,
                 "Z": 1.0
             },
-            "Vertices": [],
-            "Triangles": []
+            "Scale": {
+                "X": 2.0,
+                "Y": 2.0,
+                "Z": 2.0
+            }
         }
     },
     "Obstacle": {

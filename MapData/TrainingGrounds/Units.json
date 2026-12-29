@@ -98,19 +98,22 @@
         "Collider": {
             "Layer": 0,
             "Collider": {
-                "Type": "Box",
-                "Offset": {
+                "$type": "BoxColliderData",
+                "Center": {
                     "X": 0.0,
-                    "Y": 4.125,
+                    "Y": 2.75,
                     "Z": 0.0
                 },
                 "Size": {
-                    "X": 1.49999976,
-                    "Y": 3.95249987,
-                    "Z": 1.49999976
+                    "X": 2.0,
+                    "Y": 5.27,
+                    "Z": 2.0
                 },
-                "Vertices": [],
-                "Triangles": []
+                "Scale": {
+                    "X": 1.49999976,
+                    "Y": 1.5,
+                    "Z": 1.49999976
+                }
             }
         },
         "Obstacle": null,
@@ -146,19 +149,22 @@
         "Collider": {
             "Layer": 12,
             "Collider": {
-                "Type": "Box",
-                "Offset": {
+                "$type": "BoxColliderData",
+                "Center": {
                     "X": 0.0,
                     "Y": 0.0,
                     "Z": 0.0
                 },
                 "Size": {
-                    "X": 2.50000358,
-                    "Y": 0.5,
-                    "Z": 2.50000358
+                    "X": 5.0,
+                    "Y": 1.0,
+                    "Z": 5.0
                 },
-                "Vertices": [],
-                "Triangles": []
+                "Scale": {
+                    "X": 1.00000143,
+                    "Y": 1.0,
+                    "Z": 1.00000143
+                }
             }
         },
         "Obstacle": null,
@@ -263,19 +269,22 @@
         "Collider": {
             "Layer": 0,
             "Collider": {
-                "Type": "Box",
-                "Offset": {
+                "$type": "BoxColliderData",
+                "Center": {
                     "X": 0.0,
-                    "Y": 4.125,
+                    "Y": 2.75,
                     "Z": 0.0
                 },
                 "Size": {
-                    "X": 1.49999976,
-                    "Y": 3.95249987,
-                    "Z": 1.49999976
+                    "X": 2.0,
+                    "Y": 5.27,
+                    "Z": 2.0
                 },
-                "Vertices": [],
-                "Triangles": []
+                "Scale": {
+                    "X": 1.49999976,
+                    "Y": 1.5,
+                    "Z": 1.49999976
+                }
             }
         },
         "Obstacle": null,
@@ -311,19 +320,22 @@
         "Collider": {
             "Layer": 12,
             "Collider": {
-                "Type": "Box",
-                "Offset": {
+                "$type": "BoxColliderData",
+                "Center": {
                     "X": 0.0,
                     "Y": 0.0,
                     "Z": 0.0
                 },
                 "Size": {
-                    "X": 2.50000048,
-                    "Y": 0.5,
-                    "Z": 2.50000048
+                    "X": 5.0,
+                    "Y": 1.0,
+                    "Z": 5.0
                 },
-                "Vertices": [],
-                "Triangles": []
+                "Scale": {
+                    "X": 1.00000024,
+                    "Y": 1.0,
+                    "Z": 1.00000024
+                }
             }
         },
         "Obstacle": null,
@@ -428,19 +440,22 @@
         "Collider": {
             "Layer": 9,
             "Collider": {
-                "Type": "Box",
-                "Offset": {
+                "$type": "BoxColliderData",
+                "Center": {
                     "X": 0.0,
-                    "Y": 5.25,
+                    "Y": 1.5,
                     "Z": 0.0
                 },
                 "Size": {
-                    "X": 3.49999928,
-                    "Y": 5.25,
-                    "Z": 3.49999928
+                    "X": 2.0,
+                    "Y": 3.0,
+                    "Z": 2.0
                 },
-                "Vertices": [],
-                "Triangles": []
+                "Scale": {
+                    "X": 3.49999928,
+                    "Y": 3.5,
+                    "Z": 3.49999928
+                }
             }
         },
         "Obstacle": null,
@@ -545,19 +560,22 @@
         "Collider": {
             "Layer": 9,
             "Collider": {
-                "Type": "Box",
-                "Offset": {
+                "$type": "BoxColliderData",
+                "Center": {
                     "X": 0.0,
-                    "Y": 5.25,
+                    "Y": 1.5,
                     "Z": 0.0
                 },
                 "Size": {
-                    "X": 3.49999976,
-                    "Y": 5.25,
-                    "Z": 3.49999976
+                    "X": 2.0,
+                    "Y": 3.0,
+                    "Z": 2.0
                 },
-                "Vertices": [],
-                "Triangles": []
+                "Scale": {
+                    "X": 3.49999976,
+                    "Y": 3.5,
+                    "Z": 3.49999976
+                }
             }
         },
         "Obstacle": null,
@@ -593,19 +611,22 @@
         "Collider": {
             "Layer": 12,
             "Collider": {
-                "Type": "Box",
-                "Offset": {
+                "$type": "BoxColliderData",
+                "Center": {
                     "X": 0.0,
                     "Y": 0.0,
                     "Z": 0.0
                 },
                 "Size": {
-                    "X": 2.50000048,
-                    "Y": 0.5,
-                    "Z": 2.50000048
+                    "X": 5.0,
+                    "Y": 1.0,
+                    "Z": 5.0
                 },
-                "Vertices": [],
-                "Triangles": []
+                "Scale": {
+                    "X": 1.00000024,
+                    "Y": 1.0,
+                    "Z": 1.00000024
+                }
             }
         },
         "Obstacle": null,

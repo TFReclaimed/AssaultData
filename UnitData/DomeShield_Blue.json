@@ -28,19 +28,18 @@
     "Collider": {
         "Layer": 15,
         "Collider": {
-            "Type": "Sphere",
-            "Offset": {
+            "$type": "SphereColliderData",
+            "Center": {
                 "X": 0.0,
                 "Y": 0.0,
                 "Z": 0.0
             },
-            "Size": {
-                "X": 14.4,
-                "Y": 0.0,
-                "Z": 0.0
-            },
-            "Vertices": [],
-            "Triangles": []
+            "Radius": 0.48,
+            "Scale": {
+                "X": 30.0,
+                "Y": 30.0,
+                "Z": 30.0
+            }
         }
     },
     "Obstacle": null,

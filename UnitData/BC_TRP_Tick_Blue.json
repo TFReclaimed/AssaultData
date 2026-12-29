@@ -1036,19 +1036,22 @@
     "Collider": {
         "Layer": 9,
         "Collider": {
-            "Type": "Box",
-            "Offset": {
+            "$type": "BoxColliderData",
+            "Center": {
                 "X": 0.0,
-                "Y": 1.125,
+                "Y": 0.9,
                 "Z": 0.0
             },
             "Size": {
-                "X": 0.3125,
-                "Y": 1.125,
-                "Z": 0.3125
+                "X": 0.5,
+                "Y": 1.8,
+                "Z": 0.5
             },
-            "Vertices": [],
-            "Triangles": []
+            "Scale": {
+                "X": 1.25,
+                "Y": 1.25,
+                "Z": 1.25
+            }
         }
     },
     "Obstacle": null,

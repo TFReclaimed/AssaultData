@@ -3,2614 +3,3041 @@
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 107.5,
-                        "Y": 0.5,
-                        "Z": 80.0
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 215.0,
+                        "Y": 1.0,
+                        "Z": 160.0
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 11.9410038,
-                        "Y": 0.5,
-                        "Z": 18.2692642
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 23.8820076,
+                        "Y": 1.0,
+                        "Z": 36.53853
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 11.9410048,
-                        "Y": 0.5,
-                        "Z": 18.1940861
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 23.88201,
+                        "Y": 1.0,
+                        "Z": 36.3881721
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.02257967,
-                        "Y": 0.5,
-                        "Z": 8.04628
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.045159,
+                        "Y": 1.0,
+                        "Z": 16.09256
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.02257967,
-                        "Y": 0.5,
-                        "Z": 6.03562164
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.045159,
+                        "Y": 1.0,
+                        "Z": 12.0712433
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.02258,
-                        "Y": 0.5,
-                        "Z": 3.200302
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.04516,
+                        "Y": 1.0,
+                        "Z": 6.400604
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.022582,
-                        "Y": 0.5,
-                        "Z": 5.03052759
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.045164,
+                        "Y": 1.0,
+                        "Z": 10.0610552
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.022584,
-                        "Y": 0.5,
-                        "Z": 5.248068
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.045168,
+                        "Y": 1.0,
+                        "Z": 10.4961357
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.02258968,
-                        "Y": 0.5,
-                        "Z": 5.24807453
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.045179,
+                        "Y": 1.0,
+                        "Z": 10.4961491
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.0225935,
-                        "Y": 0.5,
-                        "Z": 2.86778712
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.045187,
+                        "Y": 1.0,
+                        "Z": 5.73557425
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.022596,
-                        "Y": 0.5,
-                        "Z": 2.867785
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.045192,
+                        "Y": 1.0,
+                        "Z": 5.73557
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.022598,
-                        "Y": 0.5,
-                        "Z": 2.867787
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.045196,
+                        "Y": 1.0,
+                        "Z": 5.735574
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.022602,
-                        "Y": 0.5,
-                        "Z": 2.867787
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.045204,
+                        "Y": 1.0,
+                        "Z": 5.735574
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 8.687226,
-                        "Y": 0.5,
-                        "Z": 8.265537
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 17.3744526,
+                        "Y": 1.0,
+                        "Z": 16.5310745
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.02260447,
-                        "Y": 0.5,
-                        "Z": 5.568812
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.045209,
+                        "Y": 1.0,
+                        "Z": 11.1376238
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 8.432603,
-                        "Y": 0.5,
-                        "Z": 7.03426456
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 16.8652058,
+                        "Y": 1.0,
+                        "Z": 14.0685291
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.48855972,
-                        "Y": 0.5,
-                        "Z": 9.715971
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.977119,
+                        "Y": 1.0,
+                        "Z": 19.431942
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.48855972,
-                        "Y": 0.5,
-                        "Z": 6.45366049
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.977119,
+                        "Y": 1.0,
+                        "Z": 12.907321
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.48855925,
-                        "Y": 0.5,
-                        "Z": 4.07128143
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.97711849,
+                        "Y": 1.0,
+                        "Z": 8.142563
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.488559,
-                        "Y": 0.5,
-                        "Z": 4.07128048
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.977118,
+                        "Y": 1.0,
+                        "Z": 8.142561
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.488561,
-                        "Y": 0.5,
-                        "Z": 4.071281
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.977122,
+                        "Y": 1.0,
+                        "Z": 8.142562
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.48856068,
-                        "Y": 0.5,
-                        "Z": 4.071281
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.977121,
+                        "Y": 1.0,
+                        "Z": 8.142562
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.48855972,
-                        "Y": 0.5,
-                        "Z": 3.98943281
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.977119,
+                        "Y": 1.0,
+                        "Z": 7.97886562
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.48855925,
-                        "Y": 0.5,
-                        "Z": 3.98943543
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.97711849,
+                        "Y": 1.0,
+                        "Z": 7.978871
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 5.80984,
-                        "Y": 0.5,
-                        "Z": 7.096027
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 11.61968,
+                        "Y": 1.0,
+                        "Z": 14.1920538
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.48855829,
-                        "Y": 0.5,
-                        "Z": 3.09190488
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.977117,
+                        "Y": 1.0,
+                        "Z": 6.18380976
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.488559,
-                        "Y": 0.5,
-                        "Z": 3.09190464
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.977118,
+                        "Y": 1.0,
+                        "Z": 6.18380928
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.48855257,
-                        "Y": 0.5,
-                        "Z": 4.929274
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.977105,
+                        "Y": 1.0,
+                        "Z": 9.858548
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 15.4438457,
-                        "Y": 0.5,
-                        "Z": 29.212286
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 30.8876915,
+                        "Y": 1.0,
+                        "Z": 58.424572
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 10.2871494,
-                        "Y": 0.5,
-                        "Z": 14.2996712
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 20.5742989,
+                        "Y": 1.0,
+                        "Z": 28.5993423
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 10.2871485,
-                        "Y": 0.5,
-                        "Z": 14.2996674
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 20.574297,
+                        "Y": 1.0,
+                        "Z": 28.5993347
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.022578,
-                        "Y": 0.5,
-                        "Z": 4.43759632
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.045156,
+                        "Y": 1.0,
+                        "Z": 8.875193
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.02257824,
-                        "Y": 0.5,
-                        "Z": 3.650229
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.04515648,
+                        "Y": 1.0,
+                        "Z": 7.300458
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.022579,
-                        "Y": 0.5,
-                        "Z": 5.10645437
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.045158,
+                        "Y": 1.0,
+                        "Z": 10.2129087
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.022579,
-                        "Y": 0.5,
-                        "Z": 2.50004721
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.045158,
+                        "Y": 1.0,
+                        "Z": 5.00009441
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.02258,
-                        "Y": 0.5,
-                        "Z": 3.20030165
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.04516,
+                        "Y": 1.0,
+                        "Z": 6.40060329
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.02258158,
-                        "Y": 0.5,
-                        "Z": 5.030527
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.045163,
+                        "Y": 1.0,
+                        "Z": 10.0610542
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.022583,
-                        "Y": 0.5,
-                        "Z": 5.248067
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.045166,
+                        "Y": 1.0,
+                        "Z": 10.4961338
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.02258873,
-                        "Y": 0.5,
-                        "Z": 5.24807358
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.045177,
+                        "Y": 1.0,
+                        "Z": 10.4961472
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.02259541,
-                        "Y": 0.5,
-                        "Z": 2.86778474
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.045191,
+                        "Y": 1.0,
+                        "Z": 5.73556948
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.02259731,
-                        "Y": 0.5,
-                        "Z": 2.86778641
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.045195,
+                        "Y": 1.0,
+                        "Z": 5.735573
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.022601,
-                        "Y": 0.5,
-                        "Z": 2.86778641
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.045202,
+                        "Y": 1.0,
+                        "Z": 5.735573
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 8.687226,
-                        "Y": 0.5,
-                        "Z": 8.265538
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 17.3744526,
+                        "Y": 1.0,
+                        "Z": 16.5310764
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.022603,
-                        "Y": 0.5,
-                        "Z": 5.56881046
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.045206,
+                        "Y": 1.0,
+                        "Z": 11.1376209
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.48856,
-                        "Y": 0.5,
-                        "Z": 9.715972
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.97712,
+                        "Y": 1.0,
+                        "Z": 19.4319439
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.48856,
-                        "Y": 0.5,
-                        "Z": 6.453661
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.97712,
+                        "Y": 1.0,
+                        "Z": 12.9073219
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.488561,
-                        "Y": 0.5,
-                        "Z": 4.071283
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.977122,
+                        "Y": 1.0,
+                        "Z": 8.142566
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.488562,
-                        "Y": 0.5,
-                        "Z": 4.07128143
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.977124,
+                        "Y": 1.0,
+                        "Z": 8.142563
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.48856068,
-                        "Y": 0.5,
-                        "Z": 3.98943329
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.977121,
+                        "Y": 1.0,
+                        "Z": 7.97886658
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.48855257,
-                        "Y": 0.5,
-                        "Z": 4.92927361
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.977105,
+                        "Y": 1.0,
+                        "Z": 9.858547
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 10.2871532,
-                        "Y": 0.5,
-                        "Z": 14.299675
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 20.5743065,
+                        "Y": 1.0,
+                        "Z": 28.59935
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.02257967,
-                        "Y": 0.5,
-                        "Z": 5.106455
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.045159,
+                        "Y": 1.0,
+                        "Z": 10.21291
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.022579,
-                        "Y": 0.5,
-                        "Z": 2.50004745
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.045158,
+                        "Y": 1.0,
+                        "Z": 5.000095
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.02258,
-                        "Y": 0.5,
-                        "Z": 8.046279
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.04516,
+                        "Y": 1.0,
+                        "Z": 16.0925579
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 14.6882353,
-                        "Y": 3.268595,
-                        "Z": 24.3606129
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 29.37647,
+                        "Y": 6.53719,
+                        "Z": 48.7212257
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 16.7189884,
-                        "Y": 3.268595,
-                        "Z": 24.3606148
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 33.4379768,
+                        "Y": 6.53719,
+                        "Z": 48.72123
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 3.52436876,
-                        "Y": 3.268594,
-                        "Z": 4.83527565
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 7.04873753,
+                        "Y": 6.537188,
+                        "Z": 9.670551
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 3.071759,
-                        "Y": 3.268595,
-                        "Z": 2.796542
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 6.143518,
+                        "Y": 6.53719,
+                        "Z": 5.593084
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 6.99396372,
-                        "Y": 3.268595,
-                        "Z": 2.64712048
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 13.9879274,
+                        "Y": 6.53719,
+                        "Z": 5.294241
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 6.993965,
-                        "Y": 3.268595,
-                        "Z": 2.64712
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 13.98793,
+                        "Y": 6.53719,
+                        "Z": 5.29424
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 6.99396372,
-                        "Y": 3.268595,
-                        "Z": 2.64711928
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 13.9879274,
+                        "Y": 6.53719,
+                        "Z": 5.29423857
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 3.3762784,
-                        "Y": 3.268595,
-                        "Z": 2.64711952
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 6.752557,
+                        "Y": 6.53719,
+                        "Z": 5.294239
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 1.93142211,
-                        "Y": 3.268595,
-                        "Z": 10.8149195
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 3.86284423,
+                        "Y": 6.53719,
+                        "Z": 21.6298389
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 2.78867126,
-                        "Y": 3.268595,
-                        "Z": 2.50072575
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 5.57734251,
+                        "Y": 6.53719,
+                        "Z": 5.00145149
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 2.78866982,
-                        "Y": 3.268595,
-                        "Z": 4.201819
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 5.57733965,
+                        "Y": 6.53719,
+                        "Z": 8.403638
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 2.54383445,
-                        "Y": 3.268595,
-                        "Z": 3.81445718
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 5.087669,
+                        "Y": 6.53719,
+                        "Z": 7.62891436
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 2.1932075,
-                        "Y": 3.268595,
-                        "Z": 1.70152378
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 4.386415,
+                        "Y": 6.53719,
+                        "Z": 3.40304756
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 3.07175946,
-                        "Y": 3.268595,
-                        "Z": 2.79654455
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 6.143519,
+                        "Y": 6.53719,
+                        "Z": 5.593089
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.92373657,
-                        "Y": 3.268595,
-                        "Z": 3.59405518
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 9.847473,
+                        "Y": 6.53719,
+                        "Z": 7.18811035
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.923734,
-                        "Y": 3.268595,
-                        "Z": 2.47857165
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 9.847468,
+                        "Y": 6.53719,
+                        "Z": 4.95714331
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.92373848,
-                        "Y": 3.268595,
-                        "Z": 2.478571
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 9.847477,
+                        "Y": 6.53719,
+                        "Z": 4.957142
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 8.448645,
-                        "Y": 3.268595,
-                        "Z": 1.05879021
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 16.89729,
+                        "Y": 6.53719,
+                        "Z": 2.11758041
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 8.448664,
-                        "Y": 3.268595,
-                        "Z": 1.99373484
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 16.8973274,
+                        "Y": 6.53719,
+                        "Z": 3.98746967
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 8.448672,
-                        "Y": 3.268595,
-                        "Z": 1.39444661
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 16.8973446,
+                        "Y": 6.53719,
+                        "Z": 2.78889322
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.74073553,
-                        "Y": 3.268595,
-                        "Z": 1.39444613
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 9.481471,
+                        "Y": 6.53719,
+                        "Z": 2.78889227
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.5239563,
-                        "Y": 3.268595,
-                        "Z": 1.39444506
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 9.047913,
+                        "Y": 6.53719,
+                        "Z": 2.78889012
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.52395535,
-                        "Y": 3.268595,
-                        "Z": 1.39444518
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 9.047911,
+                        "Y": 6.53719,
+                        "Z": 2.78889036
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.523956,
-                        "Y": 3.268595,
-                        "Z": 1.3944459
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 9.047912,
+                        "Y": 6.53719,
+                        "Z": 2.78889179
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 2.68816113,
-                        "Y": 0.7590068,
-                        "Z": 1.99571228
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 5.37632227,
+                        "Y": 1.5180136,
+                        "Z": 3.99142456
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 3.1092,
-                        "Y": 0.759005,
-                        "Z": 0.8547392
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 6.2184,
+                        "Y": 1.51801,
+                        "Z": 1.70947838
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 1.48018217,
-                        "Y": 0.759005,
-                        "Z": 1.99571049
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 2.96036434,
+                        "Y": 1.51801,
+                        "Z": 3.991421
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 3.37030649,
-                        "Y": 0.759005,
-                        "Z": 1.43365383
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 6.740613,
+                        "Y": 1.51801,
+                        "Z": 2.86730766
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 1.86189115,
-                        "Y": 0.968987167,
-                        "Z": 1.43365669
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 3.7237823,
+                        "Y": 1.93797433,
+                        "Z": 2.86731339
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 2.32608,
-                        "Y": 0.968984962,
-                        "Z": 1.97981381
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 4.65216,
+                        "Y": 1.93796992,
+                        "Z": 3.95962763
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 1.651663,
-                        "Y": 0.968984962,
-                        "Z": 0.8961452
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 3.303326,
+                        "Y": 1.93796992,
+                        "Z": 1.79229045
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 1.65166068,
-                        "Y": 0.968984962,
-                        "Z": 0.8961452
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 3.30332136,
+                        "Y": 1.93796992,
+                        "Z": 1.79229045
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 1.65165985,
-                        "Y": 0.968984962,
-                        "Z": 0.896145
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 3.30331969,
+                        "Y": 1.93796992,
+                        "Z": 1.79229
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 1.65165961,
-                        "Y": 0.968984962,
-                        "Z": 1.08750236
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 3.30331922,
+                        "Y": 1.93796992,
+                        "Z": 2.17500472
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 3.07175946,
-                        "Y": 3.268595,
-                        "Z": 3.904664
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 6.143519,
+                        "Y": 6.53719,
+                        "Z": 7.809328
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 3.9841435,
-                        "Y": 3.268595,
-                        "Z": 1.276153
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 7.968287,
+                        "Y": 6.53719,
+                        "Z": 2.552306
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 0.790634155,
-                        "Y": 3.268595,
-                        "Z": 2.96477413
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 1.58126831,
+                        "Y": 6.53719,
+                        "Z": 5.92954826
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 2.54383373,
-                        "Y": 3.268595,
-                        "Z": 2.49374723
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 5.08766747,
+                        "Y": 6.53719,
+                        "Z": 4.98749447
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 3.07176,
-                        "Y": 3.268595,
-                        "Z": 2.07803845
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 6.14352,
+                        "Y": 6.53719,
+                        "Z": 4.156077
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.5415554,
-                        "Y": 3.268595,
-                        "Z": 4.49880552
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 9.083111,
+                        "Y": 6.53719,
+                        "Z": 8.997611
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 7.2824645,
-                        "Y": 3.268595,
-                        "Z": 3.488643
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 14.564929,
+                        "Y": 6.53719,
+                        "Z": 6.977286
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 3.607191,
-                        "Y": 3.268595,
-                        "Z": 3.4886446
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 7.214382,
+                        "Y": 6.53719,
+                        "Z": 6.977289
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 5.10819244,
-                        "Y": 3.268595,
-                        "Z": 3.48864412
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 10.2163849,
+                        "Y": 6.53719,
+                        "Z": 6.97728825
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 2.49744272,
-                        "Y": 3.268595,
-                        "Z": 1.55543733
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 4.99488544,
+                        "Y": 6.53719,
+                        "Z": 3.11087465
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 3.07176042,
-                        "Y": 3.268595,
-                        "Z": 2.79654551
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 6.143521,
+                        "Y": 6.53719,
+                        "Z": 5.593091
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.923738,
-                        "Y": 3.268595,
-                        "Z": 3.59405613
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 9.847476,
+                        "Y": 6.53719,
+                        "Z": 7.18811226
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.92373466,
-                        "Y": 3.268595,
-                        "Z": 2.478572
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 9.847469,
+                        "Y": 6.53719,
+                        "Z": 4.957144
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 8.448661,
-                        "Y": 3.268595,
-                        "Z": 1.99373412
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 16.8973217,
+                        "Y": 6.53719,
+                        "Z": 3.98746824
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 1.65166306,
-                        "Y": 0.968984962,
-                        "Z": 0.8961453
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 3.30332613,
+                        "Y": 1.93796992,
+                        "Z": 1.79229057
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 3.07176,
-                        "Y": 3.268595,
-                        "Z": 3.90466452
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 6.14352,
+                        "Y": 6.53719,
+                        "Z": 7.809329
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 0.7906342,
-                        "Y": 3.268595,
-                        "Z": 2.96477461
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 1.58126843,
+                        "Y": 6.53719,
+                        "Z": 5.929549
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.5415554,
-                        "Y": 3.268595,
-                        "Z": 4.498806
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 9.083111,
+                        "Y": 6.53719,
+                        "Z": 8.997612
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.3670435,
-                        "Y": 3.268595,
-                        "Z": 2.07780337
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.734087,
+                        "Y": 6.53719,
+                        "Z": 4.15560675
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.367045,
-                        "Y": 3.268595,
-                        "Z": 2.578523
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.73409,
+                        "Y": 6.53719,
+                        "Z": 5.157046
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.3670435,
-                        "Y": 3.268595,
-                        "Z": 1.87398922
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.734087,
+                        "Y": 6.53719,
+                        "Z": 3.74797845
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 8.36495,
-                        "Y": 3.268595,
-                        "Z": 5.17211628
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 16.7299,
+                        "Y": 6.53719,
+                        "Z": 10.3442326
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 5.82948732,
-                        "Y": 3.268595,
-                        "Z": 8.954866
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 11.6589746,
+                        "Y": 6.53719,
+                        "Z": 17.9097328
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 11.6175041,
-                        "Y": 3.268595,
-                        "Z": 8.954864
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 23.2350082,
+                        "Y": 6.53719,
+                        "Z": 17.9097271
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 51.85479,
-                        "Y": 2.65281272,
-                        "Z": 23.0204315
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 103.709579,
+                        "Y": 5.30562544,
+                        "Z": 46.040863
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 51.8547821,
-                        "Y": 2.65281487,
-                        "Z": 22.2943611
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 103.709564,
+                        "Y": 5.30562973,
+                        "Z": 44.5887222
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 8.32782,
-                        "Y": 3.268595,
-                        "Z": 3.35095167
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 16.65564,
+                        "Y": 6.53719,
+                        "Z": 6.70190334
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 8.32782,
-                        "Y": 3.268595,
-                        "Z": 5.25591373
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 16.65564,
+                        "Y": 6.53719,
+                        "Z": 10.5118275
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 8.32782,
-                        "Y": 3.268595,
-                        "Z": 2.83572912
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 16.65564,
+                        "Y": 6.53719,
+                        "Z": 5.67145824
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 1.93881965,
-                        "Y": 4.1940794,
-                        "Z": 1.93881917
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 3.87763929,
+                        "Y": 8.388159,
+                        "Z": 3.87763834
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 1.93882,
-                        "Y": 4.19408,
-                        "Z": 1.93882
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 3.87764,
+                        "Y": 8.38816,
+                        "Z": 3.87764
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {
-                        "X": 0.459999949,
+                    "$type": "BoxColliderData",
+                    "Center": {
+                        "X": 0.46,
                         "Y": -1.54,
-                        "Z": 0.9099999
+                        "Z": 0.91
                     },
                     "Size": {
-                        "X": 4.47999954,
-                        "Y": 4.81,
-                        "Z": 3.33499956
+                        "X": 8.96,
+                        "Y": 9.62,
+                        "Z": 6.67
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 0.9999999,
+                        "Y": 1.0,
+                        "Z": 0.9999999
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {
-                        "X": -0.7200006,
-                        "Y": -3.96,
-                        "Z": -0.960000753
-                    },
-                    "Size": {
-                        "X": 1.77000141,
-                        "Y": 4.81,
-                        "Z": 3.335003
-                    },
-                    "Vertices": [],
-                    "Triangles": []
-                }
-            ]
-        },
-        {
-            "Colliders": [
-                {
-                    "Type": "Box",
-                    "Offset": {
-                        "X": -0.7200001,
-                        "Y": -3.96,
-                        "Z": -0.9600001
-                    },
-                    "Size": {
-                        "X": 1.77000022,
-                        "Y": 4.81,
-                        "Z": 3.33500051
-                    },
-                    "Vertices": [],
-                    "Triangles": []
-                }
-            ]
-        },
-        {
-            "Colliders": [
-                {
-                    "Type": "Box",
-                    "Offset": {
-                        "X": -0.720000267,
-                        "Y": -3.96,
-                        "Z": -0.960000336
-                    },
-                    "Size": {
-                        "X": 1.77000058,
-                        "Y": 4.81,
-                        "Z": 3.33500123
-                    },
-                    "Vertices": [],
-                    "Triangles": []
-                }
-            ]
-        },
-        {
-            "Colliders": [
-                {
-                    "Type": "Box",
-                    "Offset": {
-                        "X": -0.7200004,
-                        "Y": -3.96,
-                        "Z": -0.960000455
-                    },
-                    "Size": {
-                        "X": 1.77000082,
-                        "Y": 4.81,
-                        "Z": 3.33500171
-                    },
-                    "Vertices": [],
-                    "Triangles": []
-                }
-            ]
-        },
-        {
-            "Colliders": [
-                {
-                    "Type": "Box",
-                    "Offset": {
-                        "X": 0.800000131,
-                        "Y": -3.96,
-                        "Z": -0.9600001
-                    },
-                    "Size": {
-                        "X": 1.77000022,
-                        "Y": 4.81,
-                        "Z": 3.33500051
-                    },
-                    "Vertices": [],
-                    "Triangles": []
-                }
-            ]
-        },
-        {
-            "Colliders": [
-                {
-                    "Type": "Box",
-                    "Offset": {
-                        "X": 0.8000002,
-                        "Y": -3.96,
-                        "Z": -0.9600002
-                    },
-                    "Size": {
-                        "X": 1.77000046,
-                        "Y": 4.81,
-                        "Z": 3.33500075
-                    },
-                    "Vertices": [],
-                    "Triangles": []
-                }
-            ]
-        },
-        {
-            "Colliders": [
-                {
-                    "Type": "Box",
-                    "Offset": {
-                        "X": -0.7200002,
-                        "Y": -3.96,
-                        "Z": -0.9600002
-                    },
-                    "Size": {
-                        "X": 1.77000046,
-                        "Y": 4.81,
-                        "Z": 3.33500075
-                    },
-                    "Vertices": [],
-                    "Triangles": []
-                }
-            ]
-        },
-        {
-            "Colliders": [
-                {
-                    "Type": "Box",
-                    "Offset": {
-                        "X": -0.682992458,
-                        "Y": -3.75645518,
-                        "Z": -0.91065675
-                    },
-                    "Size": {
-                        "X": 1.24740982,
-                        "Y": 4.56276464,
-                        "Z": 9.419606
-                    },
-                    "Vertices": [],
-                    "Triangles": []
-                }
-            ]
-        },
-        {
-            "Colliders": [
-                {
-                    "Type": "Box",
-                    "Offset": {
-                        "X": -0.7128,
-                        "Y": -3.92039967,
-                        "Z": -0.9504
-                    },
-                    "Size": {
-                        "X": 1.30185008,
-                        "Y": 4.76189947,
-                        "Z": 9.8307
-                    },
-                    "Vertices": [],
-                    "Triangles": []
-                }
-            ]
-        },
-        {
-            "Colliders": [
-                {
-                    "Type": "Box",
-                    "Offset": {
+                    "$type": "BoxColliderData",
+                    "Center": {
                         "X": -0.72,
-                        "Y": -3.9599998,
+                        "Y": -3.96,
                         "Z": -0.96
                     },
                     "Size": {
-                        "X": 1.315,
-                        "Y": 4.80999947,
-                        "Z": 9.93
+                        "X": 3.54,
+                        "Y": 9.62,
+                        "Z": 6.67
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 1.00000083,
+                        "Y": 1.0,
+                        "Z": 1.00000083
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {
-                        "X": -0.7200002,
+                    "$type": "BoxColliderData",
+                    "Center": {
+                        "X": -0.72,
                         "Y": -3.96,
-                        "Z": -0.960000336
+                        "Z": -0.96
                     },
                     "Size": {
-                        "X": 1.31500041,
-                        "Y": 4.81,
-                        "Z": 9.930004
+                        "X": 3.54,
+                        "Y": 9.62,
+                        "Z": 6.67
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 1.00000012,
+                        "Y": 1.0,
+                        "Z": 1.00000012
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {
-                        "X": -0.681454241,
-                        "Y": -3.74799323,
-                        "Z": -0.9086052
+                    "$type": "BoxColliderData",
+                    "Center": {
+                        "X": -0.72,
+                        "Y": -3.96,
+                        "Z": -0.96
                     },
                     "Size": {
-                        "X": 1.24460042,
-                        "Y": 4.55248642,
-                        "Z": 9.398385
+                        "X": 3.54,
+                        "Y": 9.62,
+                        "Z": 6.67
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 1.00000036,
+                        "Y": 1.0,
+                        "Z": 1.00000036
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {
-                        "X": -0.712799966,
-                        "Y": -3.92039967,
-                        "Z": -0.950399935
+                    "$type": "BoxColliderData",
+                    "Center": {
+                        "X": -0.72,
+                        "Y": -3.96,
+                        "Z": -0.96
                     },
                     "Size": {
-                        "X": 1.30185,
-                        "Y": 4.76189947,
-                        "Z": 9.8307
+                        "X": 3.54,
+                        "Y": 9.62,
+                        "Z": 6.67
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 1.00000048,
+                        "Y": 1.0,
+                        "Z": 1.00000048
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {
-                        "X": -0.5640345,
-                        "Y": -3.10218549,
-                        "Z": -0.7520459
+                    "$type": "BoxColliderData",
+                    "Center": {
+                        "X": 0.8,
+                        "Y": -3.96,
+                        "Z": -0.96
                     },
                     "Size": {
-                        "X": 1.03014636,
-                        "Y": 3.76805854,
-                        "Z": 7.778976
+                        "X": 3.54,
+                        "Y": 9.62,
+                        "Z": 6.67
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 1.00000012,
+                        "Y": 1.0,
+                        "Z": 1.00000012
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {
-                        "X": -0.712800145,
-                        "Y": -3.9204,
-                        "Z": -0.950400054
+                    "$type": "BoxColliderData",
+                    "Center": {
+                        "X": 0.8,
+                        "Y": -3.96,
+                        "Z": -0.96
                     },
                     "Size": {
-                        "X": 1.3018502,
-                        "Y": 4.76189947,
-                        "Z": 9.830701
+                        "X": 3.54,
+                        "Y": 9.62,
+                        "Z": 6.67
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 1.00000024,
+                        "Y": 1.0,
+                        "Z": 1.00000024
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {
-                        "X": -0.6445585,
-                        "Y": -3.747993,
-                        "Z": -0.8594119
+                    "$type": "BoxColliderData",
+                    "Center": {
+                        "X": -0.72,
+                        "Y": -3.96,
+                        "Z": -0.96
                     },
                     "Size": {
-                        "X": 2.448427,
-                        "Y": 4.55248642,
-                        "Z": 2.44842863
+                        "X": 3.54,
+                        "Y": 9.62,
+                        "Z": 6.67
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 1.00000024,
+                        "Y": 1.0,
+                        "Z": 1.00000024
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {
-                        "X": -0.6768396,
-                        "Y": -3.72261286,
-                        "Z": -0.9024535
+                    "$type": "BoxColliderData",
+                    "Center": {
+                        "X": -0.72,
+                        "Y": -3.96,
+                        "Z": -0.96
                     },
                     "Size": {
-                        "X": 2.57105017,
-                        "Y": 4.52165842,
-                        "Z": 2.57105231
+                        "X": 2.63,
+                        "Y": 9.62,
+                        "Z": 19.86
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 0.9486006,
+                        "Y": 0.948599756,
+                        "Z": 0.9486008
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {
-                        "X": -0.646962464,
-                        "Y": -3.55828953,
-                        "Z": -0.8626172
+                    "$type": "BoxColliderData",
+                    "Center": {
+                        "X": -0.72,
+                        "Y": -3.96,
+                        "Z": -0.96
                     },
                     "Size": {
-                        "X": 2.45755863,
-                        "Y": 4.322064,
-                        "Z": 2.4575603
+                        "X": 2.63,
+                        "Y": 9.62,
+                        "Z": 19.86
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 0.99,
+                        "Y": 0.9899999,
+                        "Z": 0.99
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {
-                        "X": -0.638273,
-                        "Y": -3.510497,
-                        "Z": -0.8510312
+                    "$type": "BoxColliderData",
+                    "Center": {
+                        "X": -0.72,
+                        "Y": -3.96,
+                        "Z": -0.96
                     },
                     "Size": {
-                        "X": 2.42455077,
-                        "Y": 4.264013,
-                        "Z": 2.4245522
+                        "X": 2.63,
+                        "Y": 9.62,
+                        "Z": 19.86
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 1.0,
+                        "Y": 0.99999994,
+                        "Z": 1.0
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {
-                        "X": -0.5983252,
-                        "Y": -3.29078436,
-                        "Z": -0.7977674
+                    "$type": "BoxColliderData",
+                    "Center": {
+                        "X": -0.72,
+                        "Y": -3.96,
+                        "Z": -0.96
                     },
                     "Size": {
-                        "X": 2.2728045,
-                        "Y": 3.99713969,
-                        "Z": 2.272806
+                        "X": 2.63,
+                        "Y": 9.62,
+                        "Z": 19.86
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 1.00000024,
+                        "Y": 1.0,
+                        "Z": 1.00000036
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {
-                        "X": -0.7478616,
-                        "Y": -4.11322927,
-                        "Z": -0.9971489
+                    "$type": "BoxColliderData",
+                    "Center": {
+                        "X": -0.72,
+                        "Y": -3.96,
+                        "Z": -0.96
                     },
                     "Size": {
-                        "X": 2.84083533,
-                        "Y": 4.9961195,
-                        "Z": 2.84083557
+                        "X": 2.63,
+                        "Y": 9.62,
+                        "Z": 19.86
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 0.9464642,
+                        "Y": 0.9464629,
+                        "Z": 0.946463764
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {
-                        "X": -0.546500146,
-                        "Y": -3.00574517,
-                        "Z": -0.7286669
+                    "$type": "BoxColliderData",
+                    "Center": {
+                        "X": -0.72,
+                        "Y": -3.96,
+                        "Z": -0.96
                     },
                     "Size": {
-                        "X": 2.07594132,
-                        "Y": 3.65091753,
-                        "Z": 2.07594156
+                        "X": 2.63,
+                        "Y": 9.62,
+                        "Z": 19.86
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 0.9899999,
+                        "Y": 0.9899999,
+                        "Z": 0.98999995
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {
-                        "X": -0.6445586,
-                        "Y": -3.74799275,
-                        "Z": -0.859411955
+                    "$type": "BoxColliderData",
+                    "Center": {
+                        "X": -0.72,
+                        "Y": -3.96,
+                        "Z": -0.96
                     },
                     "Size": {
-                        "X": 2.44842744,
-                        "Y": 4.552486,
-                        "Z": 2.44842887
+                        "X": 2.63,
+                        "Y": 9.62,
+                        "Z": 19.86
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 0.7833812,
+                        "Y": 0.783380151,
+                        "Z": 0.7833812
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Mesh",
-                    "Offset": {},
-                    "Size": {},
+                    "$type": "BoxColliderData",
+                    "Center": {
+                        "X": -0.72,
+                        "Y": -3.96,
+                        "Z": -0.96
+                    },
+                    "Size": {
+                        "X": 2.63,
+                        "Y": 9.62,
+                        "Z": 19.86
+                    },
+                    "Scale": {
+                        "X": 0.9900001,
+                        "Y": 0.98999995,
+                        "Z": 0.990000069
+                    }
+                }
+            ]
+        },
+        {
+            "Colliders": [
+                {
+                    "$type": "BoxColliderData",
+                    "Center": {
+                        "X": -0.72,
+                        "Y": -3.96,
+                        "Z": -0.96
+                    },
+                    "Size": {
+                        "X": 5.47,
+                        "Y": 9.62,
+                        "Z": 5.47
+                    },
+                    "Scale": {
+                        "X": 0.8952201,
+                        "Y": 0.94646287,
+                        "Z": 0.895220757
+                    }
+                }
+            ]
+        },
+        {
+            "Colliders": [
+                {
+                    "$type": "BoxColliderData",
+                    "Center": {
+                        "X": -0.72,
+                        "Y": -3.96,
+                        "Z": -0.96
+                    },
+                    "Size": {
+                        "X": 5.47,
+                        "Y": 9.62,
+                        "Z": 5.47
+                    },
+                    "Scale": {
+                        "X": 0.940054953,
+                        "Y": 0.940053761,
+                        "Z": 0.9400557
+                    }
+                }
+            ]
+        },
+        {
+            "Colliders": [
+                {
+                    "$type": "BoxColliderData",
+                    "Center": {
+                        "X": -0.72,
+                        "Y": -3.96,
+                        "Z": -0.96
+                    },
+                    "Size": {
+                        "X": 5.47,
+                        "Y": 9.62,
+                        "Z": 5.47
+                    },
+                    "Scale": {
+                        "X": 0.898559,
+                        "Y": 0.898557961,
+                        "Z": 0.8985596
+                    }
+                }
+            ]
+        },
+        {
+            "Colliders": [
+                {
+                    "$type": "BoxColliderData",
+                    "Center": {
+                        "X": -0.72,
+                        "Y": -3.96,
+                        "Z": -0.96
+                    },
+                    "Size": {
+                        "X": 5.47,
+                        "Y": 9.62,
+                        "Z": 5.47
+                    },
+                    "Scale": {
+                        "X": 0.8864902,
+                        "Y": 0.886489153,
+                        "Z": 0.8864908
+                    }
+                }
+            ]
+        },
+        {
+            "Colliders": [
+                {
+                    "$type": "BoxColliderData",
+                    "Center": {
+                        "X": -0.72,
+                        "Y": -3.96,
+                        "Z": -0.96
+                    },
+                    "Size": {
+                        "X": 5.47,
+                        "Y": 9.62,
+                        "Z": 5.47
+                    },
+                    "Scale": {
+                        "X": 0.8310072,
+                        "Y": 0.831006169,
+                        "Z": 0.8310077
+                    }
+                }
+            ]
+        },
+        {
+            "Colliders": [
+                {
+                    "$type": "BoxColliderData",
+                    "Center": {
+                        "X": -0.72,
+                        "Y": -3.96,
+                        "Z": -0.96
+                    },
+                    "Size": {
+                        "X": 5.47,
+                        "Y": 9.62,
+                        "Z": 5.47
+                    },
+                    "Scale": {
+                        "X": 1.03869665,
+                        "Y": 1.03869426,
+                        "Z": 1.03869677
+                    }
+                }
+            ]
+        },
+        {
+            "Colliders": [
+                {
+                    "$type": "BoxColliderData",
+                    "Center": {
+                        "X": -0.72,
+                        "Y": -3.96,
+                        "Z": -0.96
+                    },
+                    "Size": {
+                        "X": 5.47,
+                        "Y": 9.62,
+                        "Z": 5.47
+                    },
+                    "Scale": {
+                        "X": 0.759027958,
+                        "Y": 0.7590265,
+                        "Z": 0.759028
+                    }
+                }
+            ]
+        },
+        {
+            "Colliders": [
+                {
+                    "$type": "BoxColliderData",
+                    "Center": {
+                        "X": -0.72,
+                        "Y": -3.96,
+                        "Z": -0.96
+                    },
+                    "Size": {
+                        "X": 5.47,
+                        "Y": 9.62,
+                        "Z": 5.47
+                    },
+                    "Scale": {
+                        "X": 0.8952203,
+                        "Y": 0.9464628,
+                        "Z": 0.8952208
+                    }
+                }
+            ]
+        },
+        {
+            "Colliders": [
+                {
+                    "$type": "MeshColliderData",
                     "Vertices": [
-                        263.260925,
-                        -5.845567E-15,
-                        263.260925,
-                        210.608749,
-                        -5.845567E-15,
-                        263.260925,
-                        157.956558,
-                        -5.845567E-15,
-                        263.260925,
-                        105.304367,
-                        -5.845567E-15,
-                        263.260925,
-                        52.6521835,
-                        -5.845567E-15,
-                        263.260925,
+                        5.0,
+                        -1.110223E-16,
+                        5.0,
+                        4.0,
+                        -1.110223E-16,
+                        5.0,
+                        3.0,
+                        -1.110223E-16,
+                        5.0,
+                        1.99999988,
+                        -1.110223E-16,
+                        5.0,
+                        0.99999994,
+                        -1.110223E-16,
+                        5.0,
                         0.0,
-                        -5.845567E-15,
-                        263.260925,
-                        -52.6522,
-                        -5.845567E-15,
-                        263.260925,
-                        -105.304367,
-                        -5.845567E-15,
-                        263.260925,
-                        -157.956558,
-                        -5.845567E-15,
-                        263.260925,
-                        -210.60878,
-                        -5.845567E-15,
-                        263.260925,
-                        -263.260925,
-                        -5.845567E-15,
-                        263.260925,
-                        263.260925,
-                        -4.67645366E-15,
-                        210.608749,
-                        210.608749,
-                        -4.67645366E-15,
-                        210.608749,
-                        157.956558,
-                        -4.67645366E-15,
-                        210.608749,
-                        105.304367,
-                        -4.67645366E-15,
-                        210.608749,
-                        52.6521835,
-                        -4.67645366E-15,
-                        210.608749,
+                        -1.110223E-16,
+                        5.0,
+                        -1.00000024,
+                        -1.110223E-16,
+                        5.0,
+                        -1.99999988,
+                        -1.110223E-16,
+                        5.0,
+                        -3.0,
+                        -1.110223E-16,
+                        5.0,
+                        -4.00000048,
+                        -1.110223E-16,
+                        5.0,
+                        -5.0,
+                        -1.110223E-16,
+                        5.0,
+                        5.0,
+                        -8.881784E-17,
+                        4.0,
+                        4.0,
+                        -8.881784E-17,
+                        4.0,
+                        3.0,
+                        -8.881784E-17,
+                        4.0,
+                        1.99999988,
+                        -8.881784E-17,
+                        4.0,
+                        0.99999994,
+                        -8.881784E-17,
+                        4.0,
                         0.0,
-                        -4.67645366E-15,
-                        210.608749,
-                        -52.6522,
-                        -4.67645366E-15,
-                        210.608749,
-                        -105.304367,
-                        -4.67645366E-15,
-                        210.608749,
-                        -157.956558,
-                        -4.67645366E-15,
-                        210.608749,
-                        -210.60878,
-                        -4.67645366E-15,
-                        210.608749,
-                        -263.260925,
-                        -4.67645366E-15,
-                        210.608749,
-                        263.260925,
-                        -3.50734045E-15,
-                        157.956558,
-                        210.608749,
-                        -3.50734045E-15,
-                        157.956558,
-                        157.956558,
-                        -3.50734045E-15,
-                        157.956558,
-                        105.304367,
-                        -3.50734045E-15,
-                        157.956558,
-                        52.6521835,
-                        -3.50734045E-15,
-                        157.956558,
+                        -8.881784E-17,
+                        4.0,
+                        -1.00000024,
+                        -8.881784E-17,
+                        4.0,
+                        -1.99999988,
+                        -8.881784E-17,
+                        4.0,
+                        -3.0,
+                        -8.881784E-17,
+                        4.0,
+                        -4.00000048,
+                        -8.881784E-17,
+                        4.0,
+                        -5.0,
+                        -8.881784E-17,
+                        4.0,
+                        5.0,
+                        -6.66133841E-17,
+                        3.0,
+                        4.0,
+                        -6.66133841E-17,
+                        3.0,
+                        3.0,
+                        -6.66133841E-17,
+                        3.0,
+                        1.99999988,
+                        -6.66133841E-17,
+                        3.0,
+                        0.99999994,
+                        -6.66133841E-17,
+                        3.0,
                         0.0,
-                        -3.50734045E-15,
-                        157.956558,
-                        -52.6522,
-                        -3.50734045E-15,
-                        157.956558,
-                        -105.304367,
-                        -3.50734045E-15,
-                        157.956558,
-                        -157.956558,
-                        -3.50734045E-15,
-                        157.956558,
-                        -210.60878,
-                        -3.50734045E-15,
-                        157.956558,
-                        -263.260925,
-                        -3.50734045E-15,
-                        157.956558,
-                        263.260925,
-                        -2.33822662E-15,
-                        105.304367,
-                        210.608749,
-                        -2.33822662E-15,
-                        105.304367,
-                        157.956558,
-                        -2.33822662E-15,
-                        105.304367,
-                        105.304367,
-                        -2.33822662E-15,
-                        105.304367,
-                        52.6521835,
-                        -2.33822662E-15,
-                        105.304367,
+                        -6.66133841E-17,
+                        3.0,
+                        -1.00000024,
+                        -6.66133841E-17,
+                        3.0,
+                        -1.99999988,
+                        -6.66133841E-17,
+                        3.0,
+                        -3.0,
+                        -6.66133841E-17,
+                        3.0,
+                        -4.00000048,
+                        -6.66133841E-17,
+                        3.0,
+                        -5.0,
+                        -6.66133841E-17,
+                        3.0,
+                        5.0,
+                        -4.44089183E-17,
+                        1.99999988,
+                        4.0,
+                        -4.44089183E-17,
+                        1.99999988,
+                        3.0,
+                        -4.44089183E-17,
+                        1.99999988,
+                        1.99999988,
+                        -4.44089183E-17,
+                        1.99999988,
+                        0.99999994,
+                        -4.44089183E-17,
+                        1.99999988,
                         0.0,
-                        -2.33822662E-15,
-                        105.304367,
-                        -52.6522,
-                        -2.33822662E-15,
-                        105.304367,
-                        -105.304367,
-                        -2.33822662E-15,
-                        105.304367,
-                        -157.956558,
-                        -2.33822662E-15,
-                        105.304367,
-                        -210.60878,
-                        -2.33822662E-15,
-                        105.304367,
-                        -263.260925,
-                        -2.33822662E-15,
-                        105.304367,
-                        263.260925,
-                        -1.16911331E-15,
-                        52.6521835,
-                        210.608749,
-                        -1.16911331E-15,
-                        52.6521835,
-                        157.956558,
-                        -1.16911331E-15,
-                        52.6521835,
-                        105.304367,
-                        -1.16911331E-15,
-                        52.6521835,
-                        52.6521835,
-                        -1.16911331E-15,
-                        52.6521835,
+                        -4.44089183E-17,
+                        1.99999988,
+                        -1.00000024,
+                        -4.44089183E-17,
+                        1.99999988,
+                        -1.99999988,
+                        -4.44089183E-17,
+                        1.99999988,
+                        -3.0,
+                        -4.44089183E-17,
+                        1.99999988,
+                        -4.00000048,
+                        -4.44089183E-17,
+                        1.99999988,
+                        -5.0,
+                        -4.44089183E-17,
+                        1.99999988,
+                        5.0,
+                        -2.22044592E-17,
+                        0.99999994,
+                        4.0,
+                        -2.22044592E-17,
+                        0.99999994,
+                        3.0,
+                        -2.22044592E-17,
+                        0.99999994,
+                        1.99999988,
+                        -2.22044592E-17,
+                        0.99999994,
+                        0.99999994,
+                        -2.22044592E-17,
+                        0.99999994,
                         0.0,
-                        -1.16911331E-15,
-                        52.6521835,
-                        -52.6522,
-                        -1.16911331E-15,
-                        52.6521835,
-                        -105.304367,
-                        -1.16911331E-15,
-                        52.6521835,
-                        -157.956558,
-                        -1.16911331E-15,
-                        52.6521835,
-                        -210.60878,
-                        -1.16911331E-15,
-                        52.6521835,
-                        -263.260925,
-                        -1.16911331E-15,
-                        52.6521835,
-                        263.260925,
-                        0.0,
-                        0.0,
-                        210.608749,
+                        -2.22044592E-17,
+                        0.99999994,
+                        -1.00000024,
+                        -2.22044592E-17,
+                        0.99999994,
+                        -1.99999988,
+                        -2.22044592E-17,
+                        0.99999994,
+                        -3.0,
+                        -2.22044592E-17,
+                        0.99999994,
+                        -4.00000048,
+                        -2.22044592E-17,
+                        0.99999994,
+                        -5.0,
+                        -2.22044592E-17,
+                        0.99999994,
+                        5.0,
                         0.0,
                         0.0,
-                        157.956558,
+                        4.0,
                         0.0,
                         0.0,
-                        105.304367,
+                        3.0,
                         0.0,
                         0.0,
-                        52.6521835,
+                        1.99999988,
                         0.0,
                         0.0,
+                        0.99999994,
                         0.0,
                         0.0,
                         0.0,
-                        -52.6522,
                         0.0,
                         0.0,
-                        -105.304367,
+                        -1.00000024,
                         0.0,
                         0.0,
-                        -157.956558,
+                        -1.99999988,
                         0.0,
                         0.0,
-                        -210.60878,
+                        -3.0,
                         0.0,
                         0.0,
-                        -263.260925,
+                        -4.00000048,
                         0.0,
                         0.0,
-                        263.260925,
-                        1.16911373E-15,
-                        -52.6522,
-                        210.608749,
-                        1.16911373E-15,
-                        -52.6522,
-                        157.956558,
-                        1.16911373E-15,
-                        -52.6522,
-                        105.304367,
-                        1.16911373E-15,
-                        -52.6522,
-                        52.6521835,
-                        1.16911373E-15,
-                        -52.6522,
+                        -5.0,
                         0.0,
-                        1.16911373E-15,
-                        -52.6522,
-                        -52.6522,
-                        1.16911373E-15,
-                        -52.6522,
-                        -105.304367,
-                        1.16911373E-15,
-                        -52.6522,
-                        -157.956558,
-                        1.16911373E-15,
-                        -52.6522,
-                        -210.60878,
-                        1.16911373E-15,
-                        -52.6522,
-                        -263.260925,
-                        1.16911373E-15,
-                        -52.6522,
-                        263.260925,
-                        2.33822662E-15,
-                        -105.304367,
-                        210.608749,
-                        2.33822662E-15,
-                        -105.304367,
-                        157.956558,
-                        2.33822662E-15,
-                        -105.304367,
-                        105.304367,
-                        2.33822662E-15,
-                        -105.304367,
-                        52.6521835,
-                        2.33822662E-15,
-                        -105.304367,
                         0.0,
-                        2.33822662E-15,
-                        -105.304367,
-                        -52.6522,
-                        2.33822662E-15,
-                        -105.304367,
-                        -105.304367,
-                        2.33822662E-15,
-                        -105.304367,
-                        -157.956558,
-                        2.33822662E-15,
-                        -105.304367,
-                        -210.60878,
-                        2.33822662E-15,
-                        -105.304367,
-                        -263.260925,
-                        2.33822662E-15,
-                        -105.304367,
-                        263.260925,
-                        3.50734045E-15,
-                        -157.956558,
-                        210.608749,
-                        3.50734045E-15,
-                        -157.956558,
-                        157.956558,
-                        3.50734045E-15,
-                        -157.956558,
-                        105.304367,
-                        3.50734045E-15,
-                        -157.956558,
-                        52.6521835,
-                        3.50734045E-15,
-                        -157.956558,
+                        5.0,
+                        2.22044658E-17,
+                        -1.00000024,
+                        4.0,
+                        2.22044658E-17,
+                        -1.00000024,
+                        3.0,
+                        2.22044658E-17,
+                        -1.00000024,
+                        1.99999988,
+                        2.22044658E-17,
+                        -1.00000024,
+                        0.99999994,
+                        2.22044658E-17,
+                        -1.00000024,
                         0.0,
-                        3.50734045E-15,
-                        -157.956558,
-                        -52.6522,
-                        3.50734045E-15,
-                        -157.956558,
-                        -105.304367,
-                        3.50734045E-15,
-                        -157.956558,
-                        -157.956558,
-                        3.50734045E-15,
-                        -157.956558,
-                        -210.60878,
-                        3.50734045E-15,
-                        -157.956558,
-                        -263.260925,
-                        3.50734045E-15,
-                        -157.956558,
-                        263.260925,
-                        4.676454E-15,
-                        -210.60878,
-                        210.608749,
-                        4.676454E-15,
-                        -210.60878,
-                        157.956558,
-                        4.676454E-15,
-                        -210.60878,
-                        105.304367,
-                        4.676454E-15,
-                        -210.60878,
-                        52.6521835,
-                        4.676454E-15,
-                        -210.60878,
+                        2.22044658E-17,
+                        -1.00000024,
+                        -1.00000024,
+                        2.22044658E-17,
+                        -1.00000024,
+                        -1.99999988,
+                        2.22044658E-17,
+                        -1.00000024,
+                        -3.0,
+                        2.22044658E-17,
+                        -1.00000024,
+                        -4.00000048,
+                        2.22044658E-17,
+                        -1.00000024,
+                        -5.0,
+                        2.22044658E-17,
+                        -1.00000024,
+                        5.0,
+                        4.44089183E-17,
+                        -1.99999988,
+                        4.0,
+                        4.44089183E-17,
+                        -1.99999988,
+                        3.0,
+                        4.44089183E-17,
+                        -1.99999988,
+                        1.99999988,
+                        4.44089183E-17,
+                        -1.99999988,
+                        0.99999994,
+                        4.44089183E-17,
+                        -1.99999988,
                         0.0,
-                        4.676454E-15,
-                        -210.60878,
-                        -52.6522,
-                        4.676454E-15,
-                        -210.60878,
-                        -105.304367,
-                        4.676454E-15,
-                        -210.60878,
-                        -157.956558,
-                        4.676454E-15,
-                        -210.60878,
-                        -210.60878,
-                        4.676454E-15,
-                        -210.60878,
-                        -263.260925,
-                        4.676454E-15,
-                        -210.60878,
-                        263.260925,
-                        5.845567E-15,
-                        -263.260925,
-                        210.608749,
-                        5.845567E-15,
-                        -263.260925,
-                        157.956558,
-                        5.845567E-15,
-                        -263.260925,
-                        105.304367,
-                        5.845567E-15,
-                        -263.260925,
-                        52.6521835,
-                        5.845567E-15,
-                        -263.260925,
+                        4.44089183E-17,
+                        -1.99999988,
+                        -1.00000024,
+                        4.44089183E-17,
+                        -1.99999988,
+                        -1.99999988,
+                        4.44089183E-17,
+                        -1.99999988,
+                        -3.0,
+                        4.44089183E-17,
+                        -1.99999988,
+                        -4.00000048,
+                        4.44089183E-17,
+                        -1.99999988,
+                        -5.0,
+                        4.44089183E-17,
+                        -1.99999988,
+                        5.0,
+                        6.66133841E-17,
+                        -3.0,
+                        4.0,
+                        6.66133841E-17,
+                        -3.0,
+                        3.0,
+                        6.66133841E-17,
+                        -3.0,
+                        1.99999988,
+                        6.66133841E-17,
+                        -3.0,
+                        0.99999994,
+                        6.66133841E-17,
+                        -3.0,
                         0.0,
-                        5.845567E-15,
-                        -263.260925,
-                        -52.6522,
-                        5.845567E-15,
-                        -263.260925,
-                        -105.304367,
-                        5.845567E-15,
-                        -263.260925,
-                        -157.956558,
-                        5.845567E-15,
-                        -263.260925,
-                        -210.60878,
-                        5.845567E-15,
-                        -263.260925,
-                        -263.260925,
-                        5.845567E-15,
-                        -263.260925
+                        6.66133841E-17,
+                        -3.0,
+                        -1.00000024,
+                        6.66133841E-17,
+                        -3.0,
+                        -1.99999988,
+                        6.66133841E-17,
+                        -3.0,
+                        -3.0,
+                        6.66133841E-17,
+                        -3.0,
+                        -4.00000048,
+                        6.66133841E-17,
+                        -3.0,
+                        -5.0,
+                        6.66133841E-17,
+                        -3.0,
+                        5.0,
+                        8.881785E-17,
+                        -4.00000048,
+                        4.0,
+                        8.881785E-17,
+                        -4.00000048,
+                        3.0,
+                        8.881785E-17,
+                        -4.00000048,
+                        1.99999988,
+                        8.881785E-17,
+                        -4.00000048,
+                        0.99999994,
+                        8.881785E-17,
+                        -4.00000048,
+                        0.0,
+                        8.881785E-17,
+                        -4.00000048,
+                        -1.00000024,
+                        8.881785E-17,
+                        -4.00000048,
+                        -1.99999988,
+                        8.881785E-17,
+                        -4.00000048,
+                        -3.0,
+                        8.881785E-17,
+                        -4.00000048,
+                        -4.00000048,
+                        8.881785E-17,
+                        -4.00000048,
+                        -5.0,
+                        8.881785E-17,
+                        -4.00000048,
+                        5.0,
+                        1.110223E-16,
+                        -5.0,
+                        4.0,
+                        1.110223E-16,
+                        -5.0,
+                        3.0,
+                        1.110223E-16,
+                        -5.0,
+                        1.99999988,
+                        1.110223E-16,
+                        -5.0,
+                        0.99999994,
+                        1.110223E-16,
+                        -5.0,
+                        0.0,
+                        1.110223E-16,
+                        -5.0,
+                        -1.00000024,
+                        1.110223E-16,
+                        -5.0,
+                        -1.99999988,
+                        1.110223E-16,
+                        -5.0,
+                        -3.0,
+                        1.110223E-16,
+                        -5.0,
+                        -4.00000048,
+                        1.110223E-16,
+                        -5.0,
+                        -5.0,
+                        1.110223E-16,
+                        -5.0
                     ],
                     "Triangles": [
                         9,
@@ -3213,487 +3640,588 @@
                         14,
                         25,
                         26
-                    ]
+                    ],
+                    "Scale": {
+                        "X": 52.6521873,
+                        "Y": 52.6521873,
+                        "Z": 52.6521873
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 3.99999952,
-                        "Y": 0.226824969,
-                        "Z": 7.014544
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
-                }
-            ]
-        },
-        {
-            "Colliders": [
-                {
-                    "Type": "Box",
-                    "Offset": {},
-                    "Size": {
-                        "X": 45.73813,
-                        "Y": 0.0308841653,
-                        "Z": 86.81749
-                    },
-                    "Vertices": [],
-                    "Triangles": []
-                }
-            ]
-        },
-        {
-            "Colliders": [
-                {
-                    "Type": "Box",
-                    "Offset": {},
-                    "Size": {
-                        "X": 11.9999981,
-                        "Y": 3.0,
-                        "Z": 2.99999952
-                    },
-                    "Vertices": [],
-                    "Triangles": []
-                }
-            ]
-        },
-        {
-            "Colliders": [
-                {
-                    "Type": "Box",
-                    "Offset": {},
-                    "Size": {
+                    "Scale": {
                         "X": 7.999999,
-                        "Y": 1.5,
-                        "Z": 4.999999
-                    },
-                    "Vertices": [],
-                    "Triangles": []
+                        "Y": 0.453649938,
+                        "Z": 14.029088
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 11.999999,
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
+                    },
+                    "Scale": {
+                        "X": 91.47626,
+                        "Y": 0.06176833,
+                        "Z": 173.634979
+                    }
+                }
+            ]
+        },
+        {
+            "Colliders": [
+                {
+                    "$type": "BoxColliderData",
+                    "Center": {},
+                    "Size": {
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
+                    },
+                    "Scale": {
+                        "X": 23.9999962,
+                        "Y": 6.0,
+                        "Z": 5.999999
+                    }
+                }
+            ]
+        },
+        {
+            "Colliders": [
+                {
+                    "$type": "BoxColliderData",
+                    "Center": {},
+                    "Size": {
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
+                    },
+                    "Scale": {
+                        "X": 15.9999981,
                         "Y": 3.0,
-                        "Z": 2.99999976
-                    },
-                    "Vertices": [],
-                    "Triangles": []
+                        "Z": 9.999998
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 8.499999,
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
+                    },
+                    "Scale": {
+                        "X": 23.9999981,
+                        "Y": 6.0,
+                        "Z": 5.99999952
+                    }
+                }
+            ]
+        },
+        {
+            "Colliders": [
+                {
+                    "$type": "BoxColliderData",
+                    "Center": {},
+                    "Size": {
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
+                    },
+                    "Scale": {
+                        "X": 16.9999981,
+                        "Y": 6.0,
+                        "Z": 4.99999952
+                    }
+                }
+            ]
+        },
+        {
+            "Colliders": [
+                {
+                    "$type": "BoxColliderData",
+                    "Center": {},
+                    "Size": {
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
+                    },
+                    "Scale": {
+                        "X": 6.99999762,
                         "Y": 3.0,
-                        "Z": 2.49999976
-                    },
-                    "Vertices": [],
-                    "Triangles": []
+                        "Z": 10.9999952
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 3.49999881,
-                        "Y": 1.5,
-                        "Z": 5.49999762
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
-                }
-            ]
-        },
-        {
-            "Colliders": [
-                {
-                    "Type": "Box",
-                    "Offset": {},
-                    "Size": {
-                        "X": 4.999998,
-                        "Y": 3.0,
-                        "Z": 1.4999994
-                    },
-                    "Vertices": [],
-                    "Triangles": []
-                }
-            ]
-        },
-        {
-            "Colliders": [
-                {
-                    "Type": "Box",
-                    "Offset": {},
-                    "Size": {
-                        "X": 9.999998,
-                        "Y": 3.0,
-                        "Z": 1.49999976
-                    },
-                    "Vertices": [],
-                    "Triangles": []
-                }
-            ]
-        },
-        {
-            "Colliders": [
-                {
-                    "Type": "Box",
-                    "Offset": {},
-                    "Size": {
-                        "X": 4.999999,
-                        "Y": 3.0,
-                        "Z": 2.49999952
-                    },
-                    "Vertices": [],
-                    "Triangles": []
-                }
-            ]
-        },
-        {
-            "Colliders": [
-                {
-                    "Type": "Box",
-                    "Offset": {},
-                    "Size": {
-                        "X": 2.44999957,
-                        "Y": 3.0,
-                        "Z": 4.499999
-                    },
-                    "Vertices": [],
-                    "Triangles": []
-                }
-            ]
-        },
-        {
-            "Colliders": [
-                {
-                    "Type": "Box",
-                    "Offset": {},
-                    "Size": {
+                    "Scale": {
                         "X": 9.999996,
+                        "Y": 6.0,
+                        "Z": 2.99999881
+                    }
+                }
+            ]
+        },
+        {
+            "Colliders": [
+                {
+                    "$type": "BoxColliderData",
+                    "Center": {},
+                    "Size": {
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
+                    },
+                    "Scale": {
+                        "X": 19.9999962,
+                        "Y": 6.0,
+                        "Z": 2.99999952
+                    }
+                }
+            ]
+        },
+        {
+            "Colliders": [
+                {
+                    "$type": "BoxColliderData",
+                    "Center": {},
+                    "Size": {
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
+                    },
+                    "Scale": {
+                        "X": 9.999998,
+                        "Y": 6.0,
+                        "Z": 4.999999
+                    }
+                }
+            ]
+        },
+        {
+            "Colliders": [
+                {
+                    "$type": "BoxColliderData",
+                    "Center": {},
+                    "Size": {
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
+                    },
+                    "Scale": {
+                        "X": 4.899999,
+                        "Y": 6.0,
+                        "Z": 8.999998
+                    }
+                }
+            ]
+        },
+        {
+            "Colliders": [
+                {
+                    "$type": "BoxColliderData",
+                    "Center": {},
+                    "Size": {
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
+                    },
+                    "Scale": {
+                        "X": 19.9999924,
+                        "Y": 6.0,
+                        "Z": 4.999998
+                    }
+                }
+            ]
+        },
+        {
+            "Colliders": [
+                {
+                    "$type": "BoxColliderData",
+                    "Center": {},
+                    "Size": {
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
+                    },
+                    "Scale": {
+                        "X": 22.9999962,
+                        "Y": 6.0,
+                        "Z": 4.999999
+                    }
+                }
+            ]
+        },
+        {
+            "Colliders": [
+                {
+                    "$type": "BoxColliderData",
+                    "Center": {},
+                    "Size": {
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
+                    },
+                    "Scale": {
+                        "X": 18.99999,
                         "Y": 3.0,
-                        "Z": 2.499999
-                    },
-                    "Vertices": [],
-                    "Triangles": []
+                        "Z": 1.99999928
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 11.4999981,
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
+                    },
+                    "Scale": {
+                        "X": 8.999995,
                         "Y": 3.0,
-                        "Z": 2.49999952
-                    },
-                    "Vertices": [],
-                    "Triangles": []
+                        "Z": 2.99999881
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 9.499995,
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
+                    },
+                    "Scale": {
+                        "X": 13.9999981,
+                        "Y": 3.0,
+                        "Z": 1.99999976
+                    }
+                }
+            ]
+        },
+        {
+            "Colliders": [
+                {
+                    "$type": "BoxColliderData",
+                    "Center": {},
+                    "Size": {
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
+                    },
+                    "Scale": {
+                        "X": 10.9999981,
+                        "Y": 3.0,
+                        "Z": 3.99999952
+                    }
+                }
+            ]
+        },
+        {
+            "Colliders": [
+                {
+                    "$type": "BoxColliderData",
+                    "Center": {},
+                    "Size": {
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
+                    },
+                    "Scale": {
+                        "X": 13.9999981,
+                        "Y": 9.0,
+                        "Z": 7.999999
+                    }
+                }
+            ]
+        },
+        {
+            "Colliders": [
+                {
+                    "$type": "BoxColliderData",
+                    "Center": {},
+                    "Size": {
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
+                    },
+                    "Scale": {
+                        "X": 0.9999998,
                         "Y": 1.5,
-                        "Z": 0.999999642
-                    },
-                    "Vertices": [],
-                    "Triangles": []
+                        "Z": 3.99999928
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 4.49999762,
-                        "Y": 1.5,
-                        "Z": 1.4999994
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
-                }
-            ]
-        },
-        {
-            "Colliders": [
-                {
-                    "Type": "Box",
-                    "Offset": {},
-                    "Size": {
+                    "Scale": {
                         "X": 6.999999,
                         "Y": 1.5,
                         "Z": 0.9999999
-                    },
-                    "Vertices": [],
-                    "Triangles": []
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 5.499999,
-                        "Y": 1.5,
-                        "Z": 1.99999976
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.999996,
+                        "Y": 12.0,
+                        "Z": 9.999996
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 6.999999,
-                        "Y": 4.5,
-                        "Z": 3.99999952
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
-                }
-            ]
-        },
-        {
-            "Colliders": [
-                {
-                    "Type": "Box",
-                    "Offset": {},
-                    "Size": {
-                        "X": 0.4999999,
-                        "Y": 0.75,
-                        "Z": 1.99999964
-                    },
-                    "Vertices": [],
-                    "Triangles": []
-                }
-            ]
-        },
-        {
-            "Colliders": [
-                {
-                    "Type": "Box",
-                    "Offset": {},
-                    "Size": {
-                        "X": 3.49999952,
-                        "Y": 0.75,
-                        "Z": 0.49999994
-                    },
-                    "Vertices": [],
-                    "Triangles": []
-                }
-            ]
-        },
-        {
-            "Colliders": [
-                {
-                    "Type": "Box",
-                    "Offset": {},
-                    "Size": {
-                        "X": 4.499998,
+                    "Scale": {
+                        "X": 20.9999962,
                         "Y": 6.0,
-                        "Z": 4.999998
-                    },
-                    "Vertices": [],
-                    "Triangles": []
+                        "Z": 5.999999
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 10.4999981,
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
+                    },
+                    "Scale": {
+                        "X": 6.999999,
                         "Y": 3.0,
+                        "Z": 10.9999981
+                    }
+                }
+            ]
+        },
+        {
+            "Colliders": [
+                {
+                    "$type": "BoxColliderData",
+                    "Center": {},
+                    "Size": {
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
+                    },
+                    "Scale": {
+                        "X": 9.999998,
+                        "Y": 6.0,
                         "Z": 2.99999952
-                    },
-                    "Vertices": [],
-                    "Triangles": []
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 3.49999952,
-                        "Y": 1.5,
-                        "Z": 5.499999
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
-                }
-            ]
-        },
-        {
-            "Colliders": [
-                {
-                    "Type": "Box",
-                    "Offset": {},
-                    "Size": {
-                        "X": 4.999999,
-                        "Y": 3.0,
-                        "Z": 1.49999976
-                    },
-                    "Vertices": [],
-                    "Triangles": []
-                }
-            ]
-        },
-        {
-            "Colliders": [
-                {
-                    "Type": "Box",
-                    "Offset": {},
-                    "Size": {
-                        "X": 0.9999999,
-                        "Y": 3.0,
-                        "Z": 2.49999952
-                    },
-                    "Vertices": [],
-                    "Triangles": []
-                }
-            ]
-        },
-        {
-            "Colliders": [
-                {
-                    "Type": "Box",
-                    "Offset": {},
-                    "Size": {
-                        "X": 11.4999971,
-                        "Y": 3.0,
-                        "Z": 2.49999928
-                    },
-                    "Vertices": [],
-                    "Triangles": []
-                }
-            ]
-        },
-        {
-            "Colliders": [
-                {
-                    "Type": "Box",
-                    "Offset": {},
-                    "Size": {
-                        "X": 9.999993,
-                        "Y": 3.0,
-                        "Z": 2.49999833
-                    },
-                    "Vertices": [],
-                    "Triangles": []
-                }
-            ]
-        },
-        {
-            "Colliders": [
-                {
-                    "Type": "Box",
-                    "Offset": {},
-                    "Size": {
-                        "X": 9.499996,
-                        "Y": 1.5,
-                        "Z": 0.999999762
-                    },
-                    "Vertices": [],
-                    "Triangles": []
-                }
-            ]
-        },
-        {
-            "Colliders": [
-                {
-                    "Type": "Box",
-                    "Offset": {},
-                    "Size": {
-                        "X": 4.499999,
+                    "Scale": {
+                        "X": 1.99999976,
                         "Y": 6.0,
                         "Z": 4.999999
-                    },
-                    "Vertices": [],
-                    "Triangles": []
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 2.50000048,
-                        "Y": 0.5,
-                        "Z": 2.50000048
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 22.9999943,
+                        "Y": 6.0,
+                        "Z": 4.99999857
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 21.291853,
-                        "Y": 1.47129762,
-                        "Z": 0.9750009
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 19.9999866,
+                        "Y": 6.0,
+                        "Z": 4.99999666
+                    }
                 }
             ]
         },
         {
             "Colliders": [
                 {
-                    "Type": "Box",
-                    "Offset": {},
+                    "$type": "BoxColliderData",
+                    "Center": {},
                     "Size": {
-                        "X": 21.2918549,
-                        "Y": 1.47129977,
-                        "Z": 0.974999964
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 18.9999924,
+                        "Y": 3.0,
+                        "Z": 1.99999952
+                    }
+                }
+            ]
+        },
+        {
+            "Colliders": [
+                {
+                    "$type": "BoxColliderData",
+                    "Center": {},
+                    "Size": {
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
+                    },
+                    "Scale": {
+                        "X": 8.999998,
+                        "Y": 12.0,
+                        "Z": 9.999998
+                    }
+                }
+            ]
+        },
+        {
+            "Colliders": [
+                {
+                    "$type": "BoxColliderData",
+                    "Center": {},
+                    "Size": {
+                        "X": 5.0,
+                        "Y": 1.0,
+                        "Z": 5.0
+                    },
+                    "Scale": {
+                        "X": 1.00000024,
+                        "Y": 1.0,
+                        "Z": 1.00000024
+                    }
+                }
+            ]
+        },
+        {
+            "Colliders": [
+                {
+                    "$type": "BoxColliderData",
+                    "Center": {},
+                    "Size": {
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
+                    },
+                    "Scale": {
+                        "X": 42.5837059,
+                        "Y": 2.94259524,
+                        "Z": 1.95000184
+                    }
+                }
+            ]
+        },
+        {
+            "Colliders": [
+                {
+                    "$type": "BoxColliderData",
+                    "Center": {},
+                    "Size": {
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
+                    },
+                    "Scale": {
+                        "X": 42.58371,
+                        "Y": 2.94259953,
+                        "Z": 1.94999993
+                    }
                 }
             ]
         }

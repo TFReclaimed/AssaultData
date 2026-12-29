@@ -25,19 +25,22 @@
                 },
                 "Layer": 0,
                 "Collider": {
-                    "Type": "Box",
-                    "Offset": {
+                    "$type": "BoxColliderData",
+                    "Center": {
                         "X": 0.0,
                         "Y": 0.0,
                         "Z": 0.0
                     },
                     "Size": {
-                        "X": 3.49999857,
-                        "Y": 3.49999952,
-                        "Z": 19.9999886
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 6.999997,
+                        "Y": 6.999999,
+                        "Z": 39.9999771
+                    }
                 }
             },
             {
@@ -61,19 +64,22 @@
                 },
                 "Layer": 0,
                 "Collider": {
-                    "Type": "Box",
-                    "Offset": {
+                    "$type": "BoxColliderData",
+                    "Center": {
                         "X": 0.0,
                         "Y": 0.0,
                         "Z": 0.0
                     },
                     "Size": {
-                        "X": 3.49999857,
-                        "Y": 3.49999952,
-                        "Z": 19.99998
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 6.999997,
+                        "Y": 6.999999,
+                        "Z": 39.99996
+                    }
                 }
             },
             {
@@ -97,19 +103,22 @@
                 },
                 "Layer": 0,
                 "Collider": {
-                    "Type": "Box",
-                    "Offset": {
+                    "$type": "BoxColliderData",
+                    "Center": {
                         "X": 0.0,
-                        "Y": 2.875,
+                        "Y": 2.5,
                         "Z": 0.0
                     },
                     "Size": {
-                        "X": 1.72499919,
-                        "Y": 2.3,
-                        "Z": 1.1499995
+                        "X": 3.0,
+                        "Y": 4.0,
+                        "Z": 2.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 1.1499995,
+                        "Y": 1.15,
+                        "Z": 1.1499995
+                    }
                 }
             },
             {
@@ -133,19 +142,22 @@
                 },
                 "Layer": 10,
                 "Collider": {
-                    "Type": "Box",
-                    "Offset": {
+                    "$type": "BoxColliderData",
+                    "Center": {
                         "X": 0.0,
                         "Y": 0.0,
                         "Z": 0.0
                     },
                     "Size": {
-                        "X": 4.499998,
-                        "Y": 7.5,
-                        "Z": 4.499998
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.999996,
+                        "Y": 15.0,
+                        "Z": 8.999996
+                    }
                 }
             },
             {
@@ -169,19 +181,22 @@
                 },
                 "Layer": 10,
                 "Collider": {
-                    "Type": "Box",
-                    "Offset": {
+                    "$type": "BoxColliderData",
+                    "Center": {
                         "X": 0.0,
                         "Y": 0.0,
                         "Z": 0.0
                     },
                     "Size": {
-                        "X": 4.499997,
-                        "Y": 7.5,
-                        "Z": 4.499997
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.999994,
+                        "Y": 15.0,
+                        "Z": 8.999994
+                    }
                 }
             },
             {
@@ -205,19 +220,22 @@
                 },
                 "Layer": 0,
                 "Collider": {
-                    "Type": "Box",
-                    "Offset": {
+                    "$type": "BoxColliderData",
+                    "Center": {
                         "X": 0.0,
-                        "Y": 2.875,
+                        "Y": 2.5,
                         "Z": 0.0
                     },
                     "Size": {
-                        "X": 1.724999,
-                        "Y": 2.3,
-                        "Z": 1.14999926
+                        "X": 3.0,
+                        "Y": 4.0,
+                        "Z": 2.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 1.14999926,
+                        "Y": 1.15,
+                        "Z": 1.14999926
+                    }
                 }
             },
             {
@@ -241,19 +259,22 @@
                 },
                 "Layer": 10,
                 "Collider": {
-                    "Type": "Box",
-                    "Offset": {
+                    "$type": "BoxColliderData",
+                    "Center": {
                         "X": 0.0,
                         "Y": 0.0,
                         "Z": 0.0
                     },
                     "Size": {
-                        "X": 5.999999,
-                        "Y": 3.0,
-                        "Z": 2.99999952
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 11.9999981,
+                        "Y": 6.0,
+                        "Z": 5.999999
+                    }
                 }
             },
             {
@@ -277,19 +298,22 @@
                 },
                 "Layer": 10,
                 "Collider": {
-                    "Type": "Box",
-                    "Offset": {
+                    "$type": "BoxColliderData",
+                    "Center": {
                         "X": 0.0,
                         "Y": 0.0,
                         "Z": 0.0
                     },
                     "Size": {
-                        "X": 2.99999952,
-                        "Y": 1.5,
-                        "Z": 2.99999952
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 5.999999,
+                        "Y": 3.0,
+                        "Z": 5.999999
+                    }
                 }
             },
             {
@@ -313,19 +337,22 @@
                 },
                 "Layer": 10,
                 "Collider": {
-                    "Type": "Box",
-                    "Offset": {
+                    "$type": "BoxColliderData",
+                    "Center": {
                         "X": 0.0,
                         "Y": 0.0,
                         "Z": 0.0
                     },
                     "Size": {
-                        "X": 4.999999,
-                        "Y": 1.5,
-                        "Z": 0.49999994
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 9.999998,
+                        "Y": 3.0,
+                        "Z": 0.9999999
+                    }
                 }
             },
             {
@@ -349,19 +376,22 @@
                 },
                 "Layer": 10,
                 "Collider": {
-                    "Type": "Box",
-                    "Offset": {
+                    "$type": "BoxColliderData",
+                    "Center": {
                         "X": 0.0,
                         "Y": 0.0,
                         "Z": 0.0
                     },
                     "Size": {
-                        "X": 5.000001,
-                        "Y": 3.0,
-                        "Z": 0.5
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 10.0000019,
+                        "Y": 6.0,
+                        "Z": 1.0
+                    }
                 }
             },
             {
@@ -385,19 +415,22 @@
                 },
                 "Layer": 10,
                 "Collider": {
-                    "Type": "Box",
-                    "Offset": {
+                    "$type": "BoxColliderData",
+                    "Center": {
                         "X": 0.0,
                         "Y": 0.0,
                         "Z": 0.0
                     },
                     "Size": {
-                        "X": 3.0,
-                        "Y": 4.5,
-                        "Z": 3.49999928
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 6.0,
+                        "Y": 9.0,
+                        "Z": 6.99999857
+                    }
                 }
             },
             {
@@ -421,19 +454,22 @@
                 },
                 "Layer": 10,
                 "Collider": {
-                    "Type": "Box",
-                    "Offset": {
+                    "$type": "BoxColliderData",
+                    "Center": {
                         "X": 0.0,
                         "Y": 0.0,
                         "Z": 0.0
                     },
                     "Size": {
-                        "X": 2.999999,
-                        "Y": 6.0,
-                        "Z": 2.99999952
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 5.999998,
+                        "Y": 12.0,
+                        "Z": 5.999999
+                    }
                 }
             },
             {
@@ -457,19 +493,22 @@
                 },
                 "Layer": 10,
                 "Collider": {
-                    "Type": "Box",
-                    "Offset": {
+                    "$type": "BoxColliderData",
+                    "Center": {
                         "X": 0.0,
                         "Y": 0.0,
                         "Z": 0.0
                     },
                     "Size": {
-                        "X": 5.999999,
-                        "Y": 3.0,
-                        "Z": 2.99999952
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 11.9999981,
+                        "Y": 6.0,
+                        "Z": 5.999999
+                    }
                 }
             },
             {
@@ -493,19 +532,22 @@
                 },
                 "Layer": 10,
                 "Collider": {
-                    "Type": "Box",
-                    "Offset": {
+                    "$type": "BoxColliderData",
+                    "Center": {
                         "X": 0.0,
                         "Y": 0.0,
                         "Z": 0.0
                     },
                     "Size": {
-                        "X": 2.99999952,
-                        "Y": 1.5,
-                        "Z": 2.99999952
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 5.999999,
+                        "Y": 3.0,
+                        "Z": 5.999999
+                    }
                 }
             },
             {
@@ -529,19 +571,22 @@
                 },
                 "Layer": 10,
                 "Collider": {
-                    "Type": "Box",
-                    "Offset": {
+                    "$type": "BoxColliderData",
+                    "Center": {
                         "X": 0.0,
                         "Y": 0.0,
                         "Z": 0.0
                     },
                     "Size": {
-                        "X": 4.999999,
-                        "Y": 1.5,
-                        "Z": 0.49999994
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 9.999998,
+                        "Y": 3.0,
+                        "Z": 0.9999999
+                    }
                 }
             },
             {
@@ -565,19 +610,22 @@
                 },
                 "Layer": 10,
                 "Collider": {
-                    "Type": "Box",
-                    "Offset": {
+                    "$type": "BoxColliderData",
+                    "Center": {
                         "X": 0.0,
                         "Y": 0.0,
                         "Z": 0.0
                     },
                     "Size": {
-                        "X": 5.000001,
-                        "Y": 3.0,
-                        "Z": 0.5
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 10.0000019,
+                        "Y": 6.0,
+                        "Z": 1.0
+                    }
                 }
             },
             {
@@ -601,19 +649,22 @@
                 },
                 "Layer": 10,
                 "Collider": {
-                    "Type": "Box",
-                    "Offset": {
+                    "$type": "BoxColliderData",
+                    "Center": {
                         "X": 0.0,
                         "Y": 0.0,
                         "Z": 0.0
                     },
                     "Size": {
-                        "X": 3.0,
-                        "Y": 4.5,
-                        "Z": 3.49999928
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 6.0,
+                        "Y": 9.0,
+                        "Z": 6.99999857
+                    }
                 }
             },
             {
@@ -637,19 +688,22 @@
                 },
                 "Layer": 10,
                 "Collider": {
-                    "Type": "Box",
-                    "Offset": {
+                    "$type": "BoxColliderData",
+                    "Center": {
                         "X": 0.0,
                         "Y": 0.0,
                         "Z": 0.0
                     },
                     "Size": {
-                        "X": 2.999999,
-                        "Y": 6.0,
-                        "Z": 2.99999952
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 5.999998,
+                        "Y": 12.0,
+                        "Z": 5.999999
+                    }
                 }
             }
         ],
@@ -2068,19 +2122,22 @@
                 },
                 "Layer": 10,
                 "Collider": {
-                    "Type": "Box",
-                    "Offset": {
+                    "$type": "BoxColliderData",
+                    "Center": {
                         "X": 0.0,
                         "Y": 0.0,
                         "Z": 0.0
                     },
                     "Size": {
-                        "X": 1.99999976,
-                        "Y": 1.5,
-                        "Z": 4.499999
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 3.99999952,
+                        "Y": 3.0,
+                        "Z": 8.999998
+                    }
                 }
             },
             {
@@ -2104,19 +2161,22 @@
                 },
                 "Layer": 10,
                 "Collider": {
-                    "Type": "Box",
-                    "Offset": {
+                    "$type": "BoxColliderData",
+                    "Center": {
                         "X": 0.0,
                         "Y": 0.0,
                         "Z": 0.0
                     },
                     "Size": {
-                        "X": 1.93018186,
-                        "Y": 1.5,
-                        "Z": 4.499997
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 3.86036372,
+                        "Y": 3.0,
+                        "Z": 8.999994
+                    }
                 }
             },
             {
@@ -2140,19 +2200,22 @@
                 },
                 "Layer": 10,
                 "Collider": {
-                    "Type": "Box",
-                    "Offset": {
+                    "$type": "BoxColliderData",
+                    "Center": {
                         "X": 0.0,
                         "Y": 0.0,
                         "Z": 0.0
                     },
                     "Size": {
-                        "X": 1.93018365,
-                        "Y": 1.5,
-                        "Z": 4.500002
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 3.8603673,
+                        "Y": 3.0,
+                        "Z": 9.000004
+                    }
                 }
             },
             {
@@ -2176,19 +2239,22 @@
                 },
                 "Layer": 10,
                 "Collider": {
-                    "Type": "Box",
-                    "Offset": {
+                    "$type": "BoxColliderData",
+                    "Center": {
                         "X": 0.0,
                         "Y": 0.0,
                         "Z": 0.0
                     },
                     "Size": {
-                        "X": 2.99999952,
-                        "Y": 1.5,
-                        "Z": 3.49999952
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 5.999999,
+                        "Y": 3.0,
+                        "Z": 6.999999
+                    }
                 }
             },
             {
@@ -2212,19 +2278,22 @@
                 },
                 "Layer": 10,
                 "Collider": {
-                    "Type": "Box",
-                    "Offset": {
+                    "$type": "BoxColliderData",
+                    "Center": {
                         "X": 0.0,
                         "Y": 0.0,
                         "Z": 0.0
                     },
                     "Size": {
-                        "X": 1.99999976,
-                        "Y": 1.5,
-                        "Z": 4.499999
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 3.99999952,
+                        "Y": 3.0,
+                        "Z": 8.999998
+                    }
                 }
             },
             {
@@ -2248,19 +2317,22 @@
                 },
                 "Layer": 10,
                 "Collider": {
-                    "Type": "Box",
-                    "Offset": {
+                    "$type": "BoxColliderData",
+                    "Center": {
                         "X": 0.0,
                         "Y": 0.0,
                         "Z": 0.0
                     },
                     "Size": {
-                        "X": 1.93018186,
-                        "Y": 1.5,
-                        "Z": 4.499997
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 3.86036372,
+                        "Y": 3.0,
+                        "Z": 8.999994
+                    }
                 }
             },
             {
@@ -2284,19 +2356,22 @@
                 },
                 "Layer": 10,
                 "Collider": {
-                    "Type": "Box",
-                    "Offset": {
+                    "$type": "BoxColliderData",
+                    "Center": {
                         "X": 0.0,
                         "Y": 0.0,
                         "Z": 0.0
                     },
                     "Size": {
-                        "X": 1.93018365,
-                        "Y": 1.5,
-                        "Z": 4.500002
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 3.8603673,
+                        "Y": 3.0,
+                        "Z": 9.000004
+                    }
                 }
             },
             {
@@ -2320,19 +2395,22 @@
                 },
                 "Layer": 10,
                 "Collider": {
-                    "Type": "Box",
-                    "Offset": {
+                    "$type": "BoxColliderData",
+                    "Center": {
                         "X": 0.0,
                         "Y": 0.0,
                         "Z": 0.0
                     },
                     "Size": {
-                        "X": 2.99999952,
-                        "Y": 1.5,
-                        "Z": 3.49999952
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 5.999999,
+                        "Y": 3.0,
+                        "Z": 6.999999
+                    }
                 }
             },
             {
@@ -2356,19 +2434,22 @@
                 },
                 "Layer": 10,
                 "Collider": {
-                    "Type": "Box",
-                    "Offset": {
+                    "$type": "BoxColliderData",
+                    "Center": {
                         "X": 0.0,
                         "Y": 0.0,
                         "Z": 0.0
                     },
                     "Size": {
-                        "X": 0.9999999,
-                        "Y": 0.75,
-                        "Z": 0.2499997
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 1.99999976,
+                        "Y": 1.5,
+                        "Z": 0.4999994
+                    }
                 }
             },
             {
@@ -2392,19 +2473,22 @@
                 },
                 "Layer": 10,
                 "Collider": {
-                    "Type": "Box",
-                    "Offset": {
+                    "$type": "BoxColliderData",
+                    "Center": {
                         "X": 0.0,
                         "Y": 0.0,
                         "Z": 0.0
                     },
                     "Size": {
-                        "X": 0.9999998,
-                        "Y": 0.75,
-                        "Z": 0.249999687
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 1.99999964,
+                        "Y": 1.5,
+                        "Z": 0.499999374
+                    }
                 }
             },
             {
@@ -2428,19 +2512,22 @@
                 },
                 "Layer": 10,
                 "Collider": {
-                    "Type": "Box",
-                    "Offset": {
+                    "$type": "BoxColliderData",
+                    "Center": {
                         "X": 0.0,
                         "Y": 0.0,
                         "Z": 0.0
                     },
                     "Size": {
-                        "X": 0.999999762,
-                        "Y": 0.75,
-                        "Z": 0.249999672
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 1.99999952,
+                        "Y": 1.5,
+                        "Z": 0.499999344
+                    }
                 }
             },
             {
@@ -2464,19 +2551,22 @@
                 },
                 "Layer": 10,
                 "Collider": {
-                    "Type": "Box",
-                    "Offset": {
+                    "$type": "BoxColliderData",
+                    "Center": {
                         "X": 0.0,
                         "Y": 0.0,
                         "Z": 0.0
                     },
                     "Size": {
-                        "X": 0.9999999,
-                        "Y": 0.75,
-                        "Z": 0.2499997
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 1.99999976,
+                        "Y": 1.5,
+                        "Z": 0.4999994
+                    }
                 }
             },
             {
@@ -2500,19 +2590,22 @@
                 },
                 "Layer": 10,
                 "Collider": {
-                    "Type": "Box",
-                    "Offset": {
+                    "$type": "BoxColliderData",
+                    "Center": {
                         "X": 0.0,
                         "Y": 0.0,
                         "Z": 0.0
                     },
                     "Size": {
-                        "X": 0.9999998,
-                        "Y": 0.75,
-                        "Z": 0.249999657
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 1.99999964,
+                        "Y": 1.5,
+                        "Z": 0.4999993
+                    }
                 }
             },
             {
@@ -2536,19 +2629,22 @@
                 },
                 "Layer": 10,
                 "Collider": {
-                    "Type": "Box",
-                    "Offset": {
+                    "$type": "BoxColliderData",
+                    "Center": {
                         "X": 0.0,
                         "Y": 0.0,
                         "Z": 0.0
                     },
                     "Size": {
-                        "X": 1.00000024,
-                        "Y": 0.75,
-                        "Z": 0.249999717
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 2.00000048,
+                        "Y": 1.5,
+                        "Z": 0.499999434
+                    }
                 }
             },
             {
@@ -2572,19 +2668,22 @@
                 },
                 "Layer": 10,
                 "Collider": {
-                    "Type": "Box",
-                    "Offset": {
+                    "$type": "BoxColliderData",
+                    "Center": {
                         "X": 0.0,
                         "Y": 0.0,
                         "Z": 0.0
                     },
                     "Size": {
-                        "X": 1.00000024,
-                        "Y": 0.75,
-                        "Z": 0.2499997
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 2.00000048,
+                        "Y": 1.5,
+                        "Z": 0.4999994
+                    }
                 }
             },
             {
@@ -2608,19 +2707,22 @@
                 },
                 "Layer": 10,
                 "Collider": {
-                    "Type": "Box",
-                    "Offset": {
+                    "$type": "BoxColliderData",
+                    "Center": {
                         "X": 0.0,
                         "Y": 0.0,
                         "Z": 0.0
                     },
                     "Size": {
-                        "X": 1.00000024,
-                        "Y": 0.75,
-                        "Z": 0.249999776
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 2.00000048,
+                        "Y": 1.5,
+                        "Z": 0.499999553
+                    }
                 }
             },
             {
@@ -2644,19 +2746,22 @@
                 },
                 "Layer": 10,
                 "Collider": {
-                    "Type": "Box",
-                    "Offset": {
+                    "$type": "BoxColliderData",
+                    "Center": {
                         "X": 0.0,
                         "Y": 0.0,
                         "Z": 0.0
                     },
                     "Size": {
-                        "X": 1.00000024,
-                        "Y": 0.75,
-                        "Z": 0.2499997
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 2.00000048,
+                        "Y": 1.5,
+                        "Z": 0.4999994
+                    }
                 }
             },
             {
@@ -2680,19 +2785,22 @@
                 },
                 "Layer": 10,
                 "Collider": {
-                    "Type": "Box",
-                    "Offset": {
+                    "$type": "BoxColliderData",
+                    "Center": {
                         "X": 0.0,
                         "Y": 0.0,
                         "Z": 0.0
                     },
                     "Size": {
                         "X": 1.0,
-                        "Y": 0.75,
-                        "Z": 0.249999732
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 2.0,
+                        "Y": 1.5,
+                        "Z": 0.499999464
+                    }
                 }
             },
             {
@@ -2716,19 +2824,22 @@
                 },
                 "Layer": 10,
                 "Collider": {
-                    "Type": "Box",
-                    "Offset": {
+                    "$type": "BoxColliderData",
+                    "Center": {
                         "X": 0.0,
                         "Y": 0.0,
                         "Z": 0.0
                     },
                     "Size": {
-                        "X": 0.9999998,
-                        "Y": 0.75,
-                        "Z": 0.249999657
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 1.99999964,
+                        "Y": 1.5,
+                        "Z": 0.4999993
+                    }
                 }
             },
             {
@@ -2752,19 +2863,22 @@
                 },
                 "Layer": 10,
                 "Collider": {
-                    "Type": "Box",
-                    "Offset": {
+                    "$type": "BoxColliderData",
+                    "Center": {
                         "X": 0.0,
                         "Y": 0.0,
                         "Z": 0.0
                     },
                     "Size": {
-                        "X": 0.9999997,
-                        "Y": 0.75,
-                        "Z": 0.249999657
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 1.9999994,
+                        "Y": 1.5,
+                        "Z": 0.4999993
+                    }
                 }
             },
             {
@@ -2788,19 +2902,22 @@
                 },
                 "Layer": 10,
                 "Collider": {
-                    "Type": "Box",
-                    "Offset": {
+                    "$type": "BoxColliderData",
+                    "Center": {
                         "X": 0.0,
                         "Y": 0.0,
                         "Z": 0.0
                     },
                     "Size": {
-                        "X": 0.999999762,
-                        "Y": 0.75,
-                        "Z": 0.249999672
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 1.99999952,
+                        "Y": 1.5,
+                        "Z": 0.499999344
+                    }
                 }
             },
             {
@@ -2824,19 +2941,22 @@
                 },
                 "Layer": 10,
                 "Collider": {
-                    "Type": "Box",
-                    "Offset": {
+                    "$type": "BoxColliderData",
+                    "Center": {
                         "X": 0.0,
                         "Y": 0.0,
                         "Z": 0.0
                     },
                     "Size": {
-                        "X": 0.9999998,
-                        "Y": 0.75,
-                        "Z": 0.249999687
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 1.99999964,
+                        "Y": 1.5,
+                        "Z": 0.499999374
+                    }
                 }
             }
         ],
@@ -4533,19 +4653,22 @@
                 },
                 "Layer": 0,
                 "Collider": {
-                    "Type": "Box",
-                    "Offset": {
+                    "$type": "BoxColliderData",
+                    "Center": {
                         "X": 0.0,
-                        "Y": 2.875,
+                        "Y": 2.5,
                         "Z": 0.0
                     },
                     "Size": {
-                        "X": 1.72499967,
-                        "Y": 2.3,
-                        "Z": 1.14999974
+                        "X": 3.0,
+                        "Y": 4.0,
+                        "Z": 2.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 1.14999974,
+                        "Y": 1.15,
+                        "Z": 1.14999974
+                    }
                 }
             },
             {
@@ -4569,19 +4692,22 @@
                 },
                 "Layer": 10,
                 "Collider": {
-                    "Type": "Box",
-                    "Offset": {
+                    "$type": "BoxColliderData",
+                    "Center": {
                         "X": 0.0,
                         "Y": 0.0,
                         "Z": 0.0
                     },
                     "Size": {
-                        "X": 4.499999,
-                        "Y": 6.0,
-                        "Z": 4.499999
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.999998,
+                        "Y": 12.0,
+                        "Z": 8.999998
+                    }
                 }
             },
             {
@@ -4605,19 +4731,22 @@
                 },
                 "Layer": 0,
                 "Collider": {
-                    "Type": "Box",
-                    "Offset": {
+                    "$type": "BoxColliderData",
+                    "Center": {
                         "X": 0.0,
                         "Y": 2.5,
                         "Z": 0.0
                     },
                     "Size": {
-                        "X": 1.72499967,
-                        "Y": 2.0,
-                        "Z": 0.9999999
+                        "X": 3.0,
+                        "Y": 4.0,
+                        "Z": 2.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 1.14999974,
+                        "Y": 1.0,
+                        "Z": 0.9999999
+                    }
                 }
             },
             {
@@ -4641,19 +4770,22 @@
                 },
                 "Layer": 10,
                 "Collider": {
-                    "Type": "Box",
-                    "Offset": {
+                    "$type": "BoxColliderData",
+                    "Center": {
                         "X": 0.0,
                         "Y": 0.0,
                         "Z": 0.0
                     },
                     "Size": {
-                        "X": 4.499999,
-                        "Y": 6.0,
-                        "Z": 4.499999
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
                     },
-                    "Vertices": [],
-                    "Triangles": []
+                    "Scale": {
+                        "X": 8.999998,
+                        "Y": 12.0,
+                        "Z": 8.999998
+                    }
                 }
             }
         ],
